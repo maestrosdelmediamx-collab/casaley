@@ -8,8 +8,8 @@ import {
   ShoppingBasket,
   MonitorPlay,
   Laptop,
-  Smartphone,
   Mail,
+  Smartphone,
   Target,
   Database,
   LineChart,
@@ -32,22 +32,22 @@ import { ContactForm } from "@/components/contact-form";
 export default function Home() {
   const stats = [
     {
-      icon: <Trophy className="h-10 w-10 text-primary" />,
+      icon: <Trophy className="h-10 w-10 text-secondary" />,
       value: "Top 3",
       label: "Retailer en México",
     },
     {
-      icon: <Store className="h-10 w-10 text-primary" />,
+      icon: <Store className="h-10 w-10 text-secondary" />,
       value: "+1,000",
       label: "Puntos de Venta",
     },
     {
-      icon: <Users className="h-10 w-10 text-primary" />,
+      icon: <Users className="h-10 w-10 text-secondary" />,
       value: "+700M",
       label: "Clientes Anuales",
     },
     {
-      icon: <TabletSmartphone className="h-10 w-10 text-primary" />,
+      icon: <TabletSmartphone className="h-10 w-10 text-secondary" />,
       value: "+10M",
       label: "Usuarios Digitales",
     },
@@ -86,17 +86,17 @@ export default function Home() {
 
   const audienceFeatures = [
     {
-      icon: <Target className="h-8 w-8 text-primary" />,
+      icon: <Target className="h-8 w-8 text-secondary" />,
       title: "Segmentación Avanzada",
       description: "Crea audiencias basadas en comportamiento de compra real y first-party data.",
     },
     {
-      icon: <Database className="h-8 w-8 text-primary" />,
+      icon: <Database className="h-8 w-8 text-secondary" />,
       title: "Data de 'Mi Chedraui'",
       description: "Aprovecha los insights del programa de lealtad más grande de México.",
     },
     {
-      icon: <LineChart className="h-8 w-8 text-primary" />,
+      icon: <LineChart className="h-8 w-8 text-secondary" />,
       title: "Medición Omnicanal",
       description: "Mide el impacto real de tus campañas tanto en el mundo físico como digital.",
     },
