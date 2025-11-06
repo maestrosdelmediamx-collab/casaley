@@ -85,7 +85,7 @@ Me interesa una campaña con los siguientes detalles:
 - Impactos estimados: ${estimatedImpacts.toLocaleString('es-MX')}
 ¡Espero su contacto!`;
 
-    const whatsappUrl = `https://wa.me/5215512345678?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/525533759369?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, "_blank");
   };
 
