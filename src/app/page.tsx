@@ -137,28 +137,28 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative bg-black">
+      <section className="relative bg-background">
         <Image
-          src="https://images.unsplash.com/photo-1583258292688-d021e96a4289?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=2070&auto=format&fit=crop"
           alt="Supermercado"
           fill
-          className="object-cover opacity-30"
+          className="object-cover opacity-10"
           priority
         />
         <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
-          <div className="text-center md:text-left text-white">
+          <div className="text-center md:text-left">
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
               <span className="text-secondary"> en el momento correcto.</span>
             </h1>
-            <p className="mt-6 max-w-3xl mx-auto md:mx-0 text-lg md:text-xl">
+            <p className="mt-6 max-w-3xl mx-auto md:mx-0 text-lg md:text-xl text-foreground">
               Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
             </p>
             <div className="mt-10 flex justify-center md:justify-start gap-4">
               <Button asChild size="lg">
                 <Link href="#solutions">Nuestras Soluciones</Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-black">
+              <Button asChild size="lg" variant="secondary">
                 <Link href="#contact">Contactar Ventas</Link>
               </Button>
             </div>
