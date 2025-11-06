@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Image from "next/image";
 import {
   Card,
   CardContent,
@@ -13,29 +14,40 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Eye, Smartphone, Store, Newspaper, Forward } from "lucide-react";
+import { Eye, Smartphone, Store, Newspaper, Forward, Tv, MapPin } from "lucide-react";
+import { Switch } from "./ui/switch";
 
 const adSpaces = [
   {
     type: "Tienda Física",
     icon: <Store className="w-5 h-5 mr-2 text-secondary" />,
     options: [
-      { id: "cabeceras", name: "Cabeceras de pasillo", impactFactor: 1.5 },
-      { id: "stoppers", name: "Stoppers en anaquel", impactFactor: 0.8 },
-      { id: "floor", name: "Gráficos de piso", impactFactor: 1.2 },
-      { id: "pantallas", name: "Pantallas en línea de cajas", impactFactor: 2.0 },
+      { id: "cabeceras", name: "Cabeceras de pasillo", impactFactor: 1.5, image: "https://picsum.photos/seed/h1/100/100" },
+      { id: "stoppers", name: "Stoppers en anaquel", impactFactor: 0.8, image: "https://picsum.photos/seed/s1/100/100" },
+      { id: "floor", name: "Gráficos de piso", impactFactor: 1.2, image: "https://picsum.photos/seed/f1/100/100" },
+      { id: "pantallas", name: "Pantallas en línea de cajas", impactFactor: 2.0, image: "https://picsum.photos/seed/d1/100/100" },
+      { id: "sampling", name: "Sampling y activaciones", impactFactor: 2.5, image: "https://picsum.photos/seed/sa1/100/100" },
     ],
   },
   {
     type: "Sitio Web y App",
     icon: <Smartphone className="w-5 h-5 mr-2 text-secondary" />,
     options: [
-      { id: "home_banner", name: "Banner en Home Page", impactFactor: 2.5 },
-      { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2 },
-      { id: "email", name: "Email Marketing", impactFactor: 1.8 },
-      { id: "push", name: "Notificaciones Push en App", impactFactor: 1.6 },
+      { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, image: "https://picsum.photos/seed/hb1/100/100" },
+      { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2, image: "https://picsum.photos/seed/sr1/100/100" },
+      { id: "email", name: "Email Marketing", impactFactor: 1.8, image: "https://picsum.photos/seed/em1/100/100" },
+      { id: "push", name: "Notificaciones Push", impactFactor: 1.6, image: "https://picsum.photos/seed/pn1/100/100" },
+      { id: "branded_content", name: "Contenido Patrocinado", impactFactor: 2.1, image: "https://picsum.photos/seed/bc1/100/100" },
     ],
   },
+  {
+    type: "Publicidad Exterior (DOOH)",
+    icon: <Tv className="w-5 h-5 mr-2 text-secondary" />,
+    options: [
+      { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, image: "https://picsum.photos/seed/dooh1/100/100" },
+      { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, image: "https://picsum.photos/seed/dooh2/100/100" },
+    ],
+  }
 ];
 
 export function AdCalculator() {
@@ -90,7 +102,7 @@ Me interesa una campaña con los siguientes detalles:
   };
 
   return (
-    <Card className="w-full max-w-4xl mx-auto">
+    <Card className="w-full max-w-5xl mx-auto">
       <CardHeader className="text-center">
         <CardTitle className="text-3xl">Calcula el Impacto de tu Campaña</CardTitle>
         <CardDescription>
@@ -122,24 +134,35 @@ Me interesa una campaña con los siguientes detalles:
              <h3 className="text-lg font-semibold">2. Elige los espacios publicitarios</h3>
             {adSpaces.map((spaceType) => (
               <div key={spaceType.type}>
-                <h4 className="font-medium flex items-center mb-2">
+                <h4 className="font-medium flex items-center mb-2 text-primary">
                   {spaceType.icon} {spaceType.type}
                 </h4>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {spaceType.options.map((option) => (
                     <div
                       key={option.id}
-                      className="flex items-center space-x-2 p-2 rounded-md hover:bg-muted cursor-pointer"
+                      className="flex items-start gap-3 p-3 rounded-lg border hover:bg-muted/50 cursor-pointer transition-colors"
                       onClick={() => handleSpaceToggle(option.id)}
                     >
                       <Checkbox
                         id={option.id}
                         checked={selectedSpaces.includes(option.id)}
                         onCheckedChange={() => handleSpaceToggle(option.id)}
+                        className="mt-1"
                       />
-                      <Label htmlFor={option.id} className="text-sm font-normal cursor-pointer">
-                        {option.name}
-                      </Label>
+                      <div className="flex-1 space-y-2">
+                        <Label htmlFor={option.id} className="text-sm font-semibold cursor-pointer leading-tight">
+                          {option.name}
+                        </Label>
+                        <div className="relative aspect-video w-full rounded-md overflow-hidden">
+                           <Image
+                            src={option.image}
+                            alt={option.name}
+                            fill
+                            className="object-cover"
+                            />
+                        </div>
+                      </div>
                     </div>
                   ))}
                 </div>
