@@ -55,12 +55,12 @@ export default function Home() {
 
   const inStoreSolutions = [
     {
-      icon: <ShoppingBasket className="h-6 w-6 text-accent" />,
+      icon: <ShoppingBasket className="h-6 w-6 text-secondary" />,
       title: "Publicidad en Pasillos",
       description: "Impacta a los clientes en el momento de decisión de compra.",
     },
     {
-      icon: <MonitorPlay className="h-6 w-6 text-accent" />,
+      icon: <MonitorPlay className="h-6 w-6 text-secondary" />,
       title: "Pantallas Digitales",
       description: "Contenido dinámico en zonas de alto tráfico como accesos y cajas.",
     },
@@ -68,17 +68,17 @@ export default function Home() {
 
   const digitalSolutions = [
     {
-      icon: <Laptop className="h-6 w-6 text-accent" />,
+      icon: <Laptop className="h-6 w-6 text-secondary" />,
       title: "Chedraui.com.mx & App",
       description: "Anuncios destacados en nuestras plataformas de e-commerce.",
     },
     {
-      icon: <Mail className="h-6 w-6 text-accent" />,
+      icon: <Mail className="h-6 w-6 text-secondary" />,
       title: "Email Marketing",
       description: "Campañas segmentadas a miembros del programa Mi Chedraui.",
     },
     {
-      icon: <Smartphone className="h-6 w-6 text-accent" />,
+      icon: <Smartphone className="h-6 w-6 text-secondary" />,
       title: "Display Programático",
       description: "Alcanza a tus audiencias en todo el ecosistema digital.",
     },
@@ -289,7 +289,7 @@ export default function Home() {
       <section id="insights" className="bg-card">
         <div className="container">
           <div className="text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm-text-4xl">
               Insights y Casos de Estudio
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
