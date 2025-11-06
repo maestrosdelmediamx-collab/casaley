@@ -137,7 +137,7 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative bg-background">
+      <section className="relative bg-card">
         <Image
           src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=2070&auto=format&fit=crop"
           alt="Supermercado"
@@ -147,7 +147,7 @@ export default function Home() {
         />
         <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
           <div className="text-center md:text-left">
-            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
+            <h1 className="text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
               <span className="text-secondary"> en el momento correcto.</span>
             </h1>
