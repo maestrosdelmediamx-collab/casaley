@@ -132,7 +132,7 @@ export default function Home() {
     { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Pantallas' },
     { icon: <Laptop className="w-8 h-8 text-primary" />, name: 'Banners Web' },
     { icon: <Mail className="w-8 h-8 text-primary" />, name: 'Escaparate' },
-    { icon: <Smartphone className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
+    { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
     { icon: <Users className="w-8 h-8 text-primary" />, name: 'Activaciones' },
   ];
 
