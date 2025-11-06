@@ -15,7 +15,7 @@ export function Logo({ className }: { className?: string }) {
         fontFamily="Inter, sans-serif"
         fontSize="20"
         fontWeight="bold"
-        fill="hsl(var(--foreground))"
+        fill="hsl(var(--primary))"
       >
         Chedraui
       </text>
@@ -25,7 +25,7 @@ export function Logo({ className }: { className?: string }) {
         fontFamily="Inter, sans-serif"
         fontSize="20"
         fontWeight="bold"
-        fill="hsl(var(--primary))"
+        fill="hsl(var(--foreground))"
       >
         Media
       </text>
