@@ -15,8 +15,6 @@ import {
   Database,
   LineChart,
   ChevronRight,
-  Newspaper,
-  Tv,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -133,8 +131,8 @@ export default function Home() {
     { icon: <ShoppingBasket className="w-8 h-8 text-primary" />, name: 'Cabeceras' },
     { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Pantallas' },
     { icon: <Laptop className="w-8 h-8 text-primary" />, name: 'Banners Web' },
-    { icon: <Newspaper className="w-8 h-8 text-primary" />, name: 'Escaparate' },
-    { icon: <Tv className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
+    { icon: <Mail className="w-8 h-8 text-primary" />, name: 'Escaparate' },
+    { icon: <Smartphone className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
     { icon: <Users className="w-8 h-8 text-primary" />, name: 'Activaciones' },
   ];
 
@@ -145,7 +143,7 @@ export default function Home() {
           src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
           alt="Supermercado"
           fill
-          className="object-cover opacity-30"
+          className="object-cover opacity-20"
           priority
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />

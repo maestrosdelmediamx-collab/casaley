@@ -14,7 +14,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Eye, Smartphone, Store, Newspaper, Forward, Tv, MapPin, Search, Mail, Bell, FileText, ShoppingBasket, MonitorPlay, ArrowRightLeft, Users } from "lucide-react";
+import { Eye, Smartphone, Store, Mail, Forward, MapPin, Search, Bell, FileText, ShoppingBasket, MonitorPlay, ArrowRightLeft, Users } from "lucide-react";
 import { Switch } from "./ui/switch";
 
 const adSpaces = [
@@ -33,7 +33,7 @@ const adSpaces = [
     type: "Sitio Web y App",
     icon: <Smartphone className="w-5 h-5 mr-2 text-primary" />,
     options: [
-      { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, icon: <Newspaper className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, icon: <FileText className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2, icon: <Search className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "email", name: "Email Marketing", impactFactor: 1.8, icon: <Mail className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "push", name: "Notificaciones Push", impactFactor: 1.6, icon: <Bell className="w-8 h-8 mx-auto text-muted-foreground" /> },
@@ -42,9 +42,9 @@ const adSpaces = [
   },
   {
     type: "Publicidad Exterior (DOOH)",
-    icon: <Tv className="w-5 h-5 mr-2 text-primary" />,
+    icon: <MonitorPlay className="w-5 h-5 mr-2 text-primary" />,
     options: [
-      { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <Tv className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   }
