@@ -129,7 +129,7 @@ export default function Home() {
     <>
       <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center bg-primary/10">
         <div className="container z-10">
-          <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
+          <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
             Conecta tu marca con millones de clientes en el momento correcto.
           </h1>
           <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
