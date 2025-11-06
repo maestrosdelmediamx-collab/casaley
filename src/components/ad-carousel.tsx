@@ -33,9 +33,9 @@ export function AdCarousel({ adTypes }: AdCarouselProps) {
           <CarouselItem key={index} className="pl-1 basis-1/2 md:basis-1/3">
             <div className="p-1">
               <Card className="bg-white/10 border-white/20 backdrop-blur-sm">
-                <CardContent className="flex flex-col items-center justify-center p-4 gap-2 text-white">
+                <CardContent className="flex flex-col items-center justify-center p-4 gap-2 text-primary">
                   {type.icon}
-                  <span className="text-sm font-medium">{type.name}</span>
+                  <span className="text-sm font-medium text-white">{type.name}</span>
                 </CardContent>
               </Card>
             </div>
