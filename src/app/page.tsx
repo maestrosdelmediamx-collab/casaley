@@ -27,7 +27,7 @@ import {
 } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ContactForm } from "@/components/contact-form";
+import { AdCalculator } from "@/components/ad-calculator";
 
 export default function Home() {
   const stats = [
@@ -147,7 +147,7 @@ export default function Home() {
       </section>
 
       <section id="about" className="bg-background">
-        <div className="container">
+        <div className="container text-center">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Nuestro Alcance en Números
@@ -173,7 +173,7 @@ export default function Home() {
       </section>
 
       <section id="solutions" className="bg-card">
-        <div className="container">
+        <div className="container text-center">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Un Ecosistema de Soluciones Omnicanal
@@ -198,7 +198,7 @@ export default function Home() {
                     data-ai-hint={PlaceHolderImages.find(p => p.id === 'solutions-in-store')?.imageHint}
                   />
                 </div>
-                <div className="space-y-6">
+                <div className="space-y-6 text-left">
                   <h3 className="text-2xl font-bold">Publicidad en el Punto de Venta</h3>
                   <p className="text-muted-foreground">
                     Captura la atención de los compradores con formatos de alto impacto en nuestros diferentes formatos de tienda: Chedraui, Chedraui Selecto y Supercito.
@@ -228,7 +228,7 @@ export default function Home() {
                     data-ai-hint={PlaceHolderImages.find(p => p.id === 'solutions-digital')?.imageHint}
                   />
                 </div>
-                <div className="space-y-6 md:order-first">
+                <div className="space-y-6 text-left md:order-first">
                   <h3 className="text-2xl font-bold">Activos Digitales y Programática</h3>
                   <p className="text-muted-foreground">
                     Llega a millones de usuarios en nuestro e-commerce, app móvil y a través de campañas de email y display programático.
@@ -252,7 +252,7 @@ export default function Home() {
       </section>
 
       <section id="audience" className="bg-background">
-        <div className="container">
+        <div className="container text-center">
           <div className="grid items-center gap-8 md:grid-cols-2 lg:gap-16">
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
@@ -263,7 +263,7 @@ export default function Home() {
                 data-ai-hint={PlaceHolderImages.find(p => p.id === 'audience')?.imageHint}
               />
             </div>
-            <div className="space-y-6">
+            <div className="space-y-6 text-left">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 Audiencias e Inteligencia
               </h2>
@@ -287,7 +287,7 @@ export default function Home() {
       </section>
 
       <section id="insights" className="bg-card">
-        <div className="container">
+        <div className="container text-center">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm-text-4xl">
               Insights y Casos de Estudio
@@ -300,7 +300,7 @@ export default function Home() {
             {articles.map((article) => {
               const image = PlaceHolderImages.find(p => p.id === article.id);
               return (
-              <Card key={article.id} className="flex flex-col">
+              <Card key={article.id} className="flex flex-col text-left">
                 <CardHeader className="p-0">
                    <div className="relative aspect-[4/3] rounded-t-lg overflow-hidden">
                     <Image
@@ -328,7 +328,7 @@ export default function Home() {
 
       <section id="contact" className="bg-background">
         <div className="container">
-          <ContactForm />
+          <AdCalculator />
         </div>
       </section>
     </>
