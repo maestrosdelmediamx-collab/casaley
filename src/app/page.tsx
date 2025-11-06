@@ -28,6 +28,7 @@ import {
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { AdCalculator } from "@/components/ad-calculator";
+import { AdCarousel } from "@/components/ad-carousel";
 
 export default function Home() {
   const stats = [
@@ -125,24 +126,45 @@ export default function Home() {
     },
   ];
 
+  const adTypes = [
+    { icon: <ShoppingBasket className="w-8 h-8" />, name: 'Cabeceras' },
+    { icon: <MonitorPlay className="w-8 h-8" />, name: 'Pantallas' },
+    { icon: <Laptop className="w-8 h-8" />, name: 'Banners Web' },
+    { icon: <Mail className="w-8 h-8" />, name: 'Email' },
+    { icon: <Smartphone className="w-8 h-8" />, name: 'Notificaciones' },
+    { icon: <Users className="w-8 h-8" />, name: 'Activaciones' },
+  ];
+
   return (
     <>
-      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center bg-primary/10">
-        <div className="container z-10">
-          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
-            <span className="text-primary">Conecta tu marca con millones de clientes</span>
-            <span className="text-secondary"> en el momento correcto.</span>
-          </h1>
-          <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
-            Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
-          </p>
-          <div className="mt-10 flex justify-center gap-4">
-            <Button asChild size="lg">
-              <Link href="#solutions">Nuestras Soluciones</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline">
-              <Link href="#contact">Contactar Ventas</Link>
-            </Button>
+      <section className="relative bg-black">
+        <Image
+          src="https://images.unsplash.com/photo-1583258292688-d021e96a4289?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+          alt="Supermercado"
+          fill
+          className="object-cover opacity-30"
+          priority
+        />
+        <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
+          <div className="hidden md:flex justify-center">
+            <AdCarousel adTypes={adTypes} />
+          </div>
+          <div className="text-center md:text-left text-white">
+            <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
+              <span className="text-primary">Conecta tu marca con millones de clientes</span>
+              <span className="text-secondary"> en el momento correcto.</span>
+            </h1>
+            <p className="mt-6 max-w-3xl mx-auto md:mx-0 text-lg md:text-xl">
+              Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
+            </p>
+            <div className="mt-10 flex justify-center md:justify-start gap-4">
+              <Button asChild size="lg">
+                <Link href="#solutions">Nuestras Soluciones</Link>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white hover:text-black">
+                <Link href="#contact">Contactar Ventas</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </section>
