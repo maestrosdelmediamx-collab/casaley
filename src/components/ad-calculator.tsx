@@ -20,7 +20,7 @@ import { Switch } from "./ui/switch";
 const adSpaces = [
   {
     type: "Tienda Física",
-    icon: <Store className="w-5 h-5 mr-2 text-secondary" />,
+    icon: <Store className="w-5 h-5 mr-2 text-primary" />,
     options: [
       { id: "cabeceras", name: "Cabeceras de pasillo", impactFactor: 1.5, icon: <ShoppingBasket className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "stoppers", name: "Stoppers en anaquel", impactFactor: 0.8, icon: <ArrowRightLeft className="w-8 h-8 mx-auto text-muted-foreground" /> },
@@ -31,7 +31,7 @@ const adSpaces = [
   },
   {
     type: "Sitio Web y App",
-    icon: <Smartphone className="w-5 h-5 mr-2 text-secondary" />,
+    icon: <Smartphone className="w-5 h-5 mr-2 text-primary" />,
     options: [
       { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, icon: <Newspaper className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2, icon: <Search className="w-8 h-8 mx-auto text-muted-foreground" /> },
@@ -42,7 +42,7 @@ const adSpaces = [
   },
   {
     type: "Publicidad Exterior (DOOH)",
-    icon: <Tv className="w-5 h-5 mr-2 text-secondary" />,
+    icon: <Tv className="w-5 h-5 mr-2 text-primary" />,
     options: [
       { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <Tv className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
@@ -182,7 +182,7 @@ Me interesa una campaña con los siguientes detalles:
 
         {/* Resultados */}
         <div className="sticky top-24">
-          <Card className="bg-primary/10">
+          <Card className="bg-muted/50">
             <CardHeader>
               <CardTitle className="flex items-center"><Eye className="mr-2"/>Estimación de Impactos</CardTitle>
             </CardHeader>
@@ -192,6 +192,7 @@ Me interesa una campaña con los siguientes detalles:
               </p>
               <p className="text-muted-foreground">Impactos visuales potenciales</p>
                <Button 
+                variant="secondary"
                 className="w-full" 
                 size="lg"
                 onClick={handleWhatsAppSubmit}
