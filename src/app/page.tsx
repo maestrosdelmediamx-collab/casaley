@@ -139,14 +139,15 @@ export default function Home() {
     <>
       <section className="relative bg-card">
         <Image
-          src="https://images.unsplash.com/photo-1543269865-cbf427effbad?q=80&w=2070&auto=format&fit=crop"
+          src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
           alt="Supermercado"
           fill
-          className="object-cover opacity-10"
+          className="object-cover opacity-20"
           priority
+          data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
         <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
-          <div className="text-center md:text-left">
+          <div className="text-left">
             <h1 className="text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
               <span className="text-secondary"> en el momento correcto.</span>
@@ -312,7 +313,7 @@ export default function Home() {
       <section id="insights" className="bg-card">
         <div className="container text-center">
           <div className="text-center">
-            <h2 className="text-3xl font-bold tracking-tight text-foreground sm-text-4xl">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Casos de estudio
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
