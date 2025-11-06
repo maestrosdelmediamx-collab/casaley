@@ -146,9 +146,6 @@ export default function Home() {
           priority
         />
         <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
-          <div className="hidden md:flex justify-center">
-            <AdCarousel adTypes={adTypes} />
-          </div>
           <div className="text-center md:text-left text-white">
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
@@ -165,6 +162,9 @@ export default function Home() {
                 <Link href="#contact">Contactar Ventas</Link>
               </Button>
             </div>
+          </div>
+          <div className="hidden md:flex justify-center">
+            <AdCarousel adTypes={adTypes} />
           </div>
         </div>
       </section>
