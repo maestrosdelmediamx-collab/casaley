@@ -14,7 +14,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Eye, Smartphone, Store, Newspaper, Forward, Tv, MapPin } from "lucide-react";
+import { Eye, Smartphone, Store, Newspaper, Forward, Tv, MapPin, Search, Mail, Bell, FileText, ShoppingBasket, MonitorPlay, ArrowRightLeft, Users } from "lucide-react";
 import { Switch } from "./ui/switch";
 
 const adSpaces = [
@@ -22,30 +22,30 @@ const adSpaces = [
     type: "Tienda Física",
     icon: <Store className="w-5 h-5 mr-2 text-secondary" />,
     options: [
-      { id: "cabeceras", name: "Cabeceras de pasillo", impactFactor: 1.5, image: "https://picsum.photos/seed/h1/100/100" },
-      { id: "stoppers", name: "Stoppers en anaquel", impactFactor: 0.8, image: "https://picsum.photos/seed/s1/100/100" },
-      { id: "floor", name: "Gráficos de piso", impactFactor: 1.2, image: "https://picsum.photos/seed/f1/100/100" },
-      { id: "pantallas", name: "Pantallas en línea de cajas", impactFactor: 2.0, image: "https://picsum.photos/seed/d1/100/100" },
-      { id: "sampling", name: "Sampling y activaciones", impactFactor: 2.5, image: "https://picsum.photos/seed/sa1/100/100" },
+      { id: "cabeceras", name: "Cabeceras de pasillo", impactFactor: 1.5, icon: <ShoppingBasket className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "stoppers", name: "Stoppers en anaquel", impactFactor: 0.8, icon: <ArrowRightLeft className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "floor", name: "Gráficos de piso", impactFactor: 1.2, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "pantallas", name: "Pantallas en línea de cajas", impactFactor: 2.0, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "sampling", name: "Sampling y activaciones", impactFactor: 2.5, icon: <Users className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   },
   {
     type: "Sitio Web y App",
     icon: <Smartphone className="w-5 h-5 mr-2 text-secondary" />,
     options: [
-      { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, image: "https://picsum.photos/seed/hb1/100/100" },
-      { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2, image: "https://picsum.photos/seed/sr1/100/100" },
-      { id: "email", name: "Email Marketing", impactFactor: 1.8, image: "https://picsum.photos/seed/em1/100/100" },
-      { id: "push", name: "Notificaciones Push", impactFactor: 1.6, image: "https://picsum.photos/seed/pn1/100/100" },
-      { id: "branded_content", name: "Contenido Patrocinado", impactFactor: 2.1, image: "https://picsum.photos/seed/bc1/100/100" },
+      { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, icon: <Newspaper className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2, icon: <Search className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "email", name: "Email Marketing", impactFactor: 1.8, icon: <Mail className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "push", name: "Notificaciones Push", impactFactor: 1.6, icon: <Bell className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "branded_content", name: "Contenido Patrocinado", impactFactor: 2.1, icon: <FileText className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   },
   {
     type: "Publicidad Exterior (DOOH)",
     icon: <Tv className="w-5 h-5 mr-2 text-secondary" />,
     options: [
-      { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, image: "https://picsum.photos/seed/dooh1/100/100" },
-      { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, image: "https://picsum.photos/seed/dooh2/100/100" },
+      { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <Tv className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   }
 ];
@@ -151,16 +151,11 @@ Me interesa una campaña con los siguientes detalles:
                         className="mt-1"
                       />
                       <div className="flex-1 space-y-2">
-                        <Label htmlFor={option.id} className="text-sm font-semibold cursor-pointer leading-tight">
+                        <Label htmlFor={option.id} className="text-sm font-semibold cursor-pointer leading-tight block">
                           {option.name}
                         </Label>
-                        <div className="relative aspect-video w-full rounded-md overflow-hidden">
-                           <Image
-                            src={option.image}
-                            alt={option.name}
-                            fill
-                            className="object-cover"
-                            />
+                         <div className="pt-2">
+                           {option.icon}
                         </div>
                       </div>
                     </div>
