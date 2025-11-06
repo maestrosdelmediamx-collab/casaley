@@ -1,3 +1,336 @@
+import Image from "next/image";
+import Link from "next/link";
+import {
+  Trophy,
+  Store,
+  Users,
+  TabletSmartphone,
+  ShoppingBasket,
+  MonitorPlay,
+  Laptop,
+  Smartphone,
+  Mail,
+  Target,
+  Database,
+  LineChart,
+  ChevronRight,
+} from "lucide-react";
+
+import { Button } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { ContactForm } from "@/components/contact-form";
+
 export default function Home() {
-  return <></>;
+  const stats = [
+    {
+      icon: <Trophy className="h-10 w-10 text-primary" />,
+      value: "Top 3",
+      label: "Retailer en México",
+    },
+    {
+      icon: <Store className="h-10 w-10 text-primary" />,
+      value: "+1,000",
+      label: "Puntos de Venta",
+    },
+    {
+      icon: <Users className="h-10 w-10 text-primary" />,
+      value: "+700M",
+      label: "Clientes Anuales",
+    },
+    {
+      icon: <TabletSmartphone className="h-10 w-10 text-primary" />,
+      value: "+10M",
+      label: "Usuarios Digitales",
+    },
+  ];
+
+  const inStoreSolutions = [
+    {
+      icon: <ShoppingBasket className="h-6 w-6 text-accent" />,
+      title: "Publicidad en Pasillos",
+      description: "Impacta a los clientes en el momento de decisión de compra.",
+    },
+    {
+      icon: <MonitorPlay className="h-6 w-6 text-accent" />,
+      title: "Pantallas Digitales",
+      description: "Contenido dinámico en zonas de alto tráfico como accesos y cajas.",
+    },
+  ];
+
+  const digitalSolutions = [
+    {
+      icon: <Laptop className="h-6 w-6 text-accent" />,
+      title: "Chedraui.com.mx & App",
+      description: "Anuncios destacados en nuestras plataformas de e-commerce.",
+    },
+    {
+      icon: <Mail className="h-6 w-6 text-accent" />,
+      title: "Email Marketing",
+      description: "Campañas segmentadas a miembros del programa Mi Chedraui.",
+    },
+    {
+      icon: <Smartphone className="h-6 w-6 text-accent" />,
+      title: "Display Programático",
+      description: "Alcanza a tus audiencias en todo el ecosistema digital.",
+    },
+  ];
+
+  const audienceFeatures = [
+    {
+      icon: <Target className="h-8 w-8 text-primary" />,
+      title: "Segmentación Avanzada",
+      description: "Crea audiencias basadas en comportamiento de compra real y first-party data.",
+    },
+    {
+      icon: <Database className="h-8 w-8 text-primary" />,
+      title: "Data de 'Mi Chedraui'",
+      description: "Aprovecha los insights del programa de lealtad más grande de México.",
+    },
+    {
+      icon: <LineChart className="h-8 w-8 text-primary" />,
+      title: "Medición Omnicanal",
+      description: "Mide el impacto real de tus campañas tanto en el mundo físico como digital.",
+    },
+  ];
+
+  const articles = [
+    {
+      id: "article-1",
+      title: "De la inspiración a la compra: El poder de la data de 'Mi Chedraui'",
+      description: "Descubre cómo los datos transforman el viaje del consumidor.",
+    },
+    {
+      id: "article-2",
+      title: "Maximizando el 'Hot Sale': Estrategias omnicanal en Chedraui",
+      description: "Prepara tus campañas para el evento de e-commerce más grande.",
+    },
+    {
+      id: "article-3",
+      title: "Nuevos formatos de publicidad In-Store en Chedraui Selecto",
+      description: "Conoce las innovadoras formas de conectar con el cliente premium.",
+    },
+    {
+      id: "article-4",
+      title: "El crecimiento del E-commerce en Supercito: Oportunidades para marcas",
+      description: "Capitaliza la conveniencia y cercanía de nuestros formatos de proximidad.",
+    },
+  ];
+
+  return (
+    <>
+      <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center bg-primary/10">
+        <div className="container z-10">
+          <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
+            Conecta tu marca con millones de clientes en el momento correcto.
+          </h1>
+          <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
+            Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
+          </p>
+          <div className="mt-10 flex justify-center gap-4">
+            <Button asChild size="lg">
+              <Link href="#solutions">Nuestras Soluciones</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline">
+              <Link href="#contact">Contactar Ventas</Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="bg-background">
+        <div className="container">
+          <div className="text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Nuestro Alcance en Números
+            </h2>
+            <p className="mt-4 text-lg text-muted-foreground">
+              La escala de Grupo Chedraui a tu disposición.
+            </p>
+          </div>
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {stats.map((stat, index) => (
+              <Card key={index} className="text-center">
+                <CardContent className="pt-6">
+                  <div className="flex justify-center">{stat.icon}</div>
+                  <p className="mt-4 text-4xl font-bold text-foreground">
+                    {stat.value}
+                  </p>
+                  <p className="mt-1 text-muted-foreground">{stat.label}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="solutions" className="bg-card">
+        <div className="container">
+          <div className="text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Un Ecosistema de Soluciones Omnicanal
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Desde el pasillo de la tienda hasta la palma de su mano, conecta con tus clientes en cada punto de contacto.
+            </p>
+          </div>
+          <Tabs defaultValue="in-store" className="mt-12 w-full">
+            <TabsList className="grid w-full max-w-md mx-auto grid-cols-2">
+              <TabsTrigger value="in-store">En Tienda</TabsTrigger>
+              <TabsTrigger value="digital">Digital</TabsTrigger>
+            </TabsList>
+            <TabsContent value="in-store">
+              <div className="mt-8 grid items-center gap-8 md:grid-cols-2 lg:gap-16">
+                <div className="relative aspect-video rounded-xl overflow-hidden">
+                  <Image
+                    src={PlaceHolderImages.find(p => p.id === 'solutions-in-store')?.imageUrl!}
+                    alt="Publicidad en tienda Chedraui"
+                    fill
+                    className="object-cover"
+                    data-ai-hint={PlaceHolderImages.find(p => p.id === 'solutions-in-store')?.imageHint}
+                  />
+                </div>
+                <div className="space-y-6">
+                  <h3 className="text-2xl font-bold">Publicidad en el Punto de Venta</h3>
+                  <p className="text-muted-foreground">
+                    Captura la atención de los compradores con formatos de alto impacto en nuestros diferentes formatos de tienda: Chedraui, Chedraui Selecto y Supercito.
+                  </p>
+                  <ul className="space-y-4">
+                    {inStoreSolutions.map((solution, index) => (
+                      <li key={index} className="flex items-start gap-4">
+                        {solution.icon}
+                        <div>
+                          <h4 className="font-semibold">{solution.title}</h4>
+                          <p className="text-sm text-muted-foreground">{solution.description}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </TabsContent>
+            <TabsContent value="digital">
+              <div className="mt-8 grid items-center gap-8 md:grid-cols-2 lg:gap-16">
+                <div className="relative aspect-video rounded-xl overflow-hidden md:order-last">
+                  <Image
+                    src={PlaceHolderImages.find(p => p.id === 'solutions-digital')?.imageUrl!}
+                    alt="Publicidad digital en Chedraui"
+                    fill
+                    className="object-cover"
+                    data-ai-hint={PlaceHolderImages.find(p => p.id === 'solutions-digital')?.imageHint}
+                  />
+                </div>
+                <div className="space-y-6 md:order-first">
+                  <h3 className="text-2xl font-bold">Activos Digitales y Programática</h3>
+                  <p className="text-muted-foreground">
+                    Llega a millones de usuarios en nuestro e-commerce, app móvil y a través de campañas de email y display programático.
+                  </p>
+                   <ul className="space-y-4">
+                    {digitalSolutions.map((solution, index) => (
+                      <li key={index} className="flex items-start gap-4">
+                        {solution.icon}
+                        <div>
+                          <h4 className="font-semibold">{solution.title}</h4>
+                          <p className="text-sm text-muted-foreground">{solution.description}</p>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </TabsContent>
+          </Tabs>
+        </div>
+      </section>
+
+      <section id="audience" className="bg-background">
+        <div className="container">
+          <div className="grid items-center gap-8 md:grid-cols-2 lg:gap-16">
+            <div className="relative aspect-video rounded-xl overflow-hidden">
+              <Image
+                src={PlaceHolderImages.find(p => p.id === 'audience')?.imageUrl!}
+                alt="Audiencias y data"
+                fill
+                className="object-cover"
+                data-ai-hint={PlaceHolderImages.find(p => p.id === 'audience')?.imageHint}
+              />
+            </div>
+            <div className="space-y-6">
+                <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                Audiencias e Inteligencia
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                Utilizamos el poder de nuestra first-party data del programa de lealtad 'Mi Chedraui' para que conectes con el cliente ideal.
+              </p>
+              <div className="space-y-4">
+                {audienceFeatures.map((feature, index) => (
+                   <div key={index} className="flex gap-4">
+                    {feature.icon}
+                     <div>
+                       <h4 className="font-semibold">{feature.title}</h4>
+                       <p className="text-sm text-muted-foreground">{feature.description}</p>
+                     </div>
+                   </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="insights" className="bg-card">
+        <div className="container">
+          <div className="text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Insights y Casos de Estudio
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Análisis y novedades del sector para maximizar tus estrategias de Retail Media.
+            </p>
+          </div>
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {articles.map((article) => {
+              const image = PlaceHolderImages.find(p => p.id === article.id);
+              return (
+              <Card key={article.id} className="flex flex-col">
+                <CardHeader className="p-0">
+                   <div className="relative aspect-[4/3] rounded-t-lg overflow-hidden">
+                    <Image
+                      src={image?.imageUrl!}
+                      alt={article.title}
+                      fill
+                      className="object-cover"
+                      data-ai-hint={image?.imageHint}
+                    />
+                  </div>
+                </CardHeader>
+                <CardContent className="flex-grow p-4">
+                  <h3 className="font-semibold leading-snug">{article.title}</h3>
+                </CardContent>
+                <CardFooter className="p-4 pt-0">
+                  <Button variant="link" className="p-0 h-auto">
+                    Leer más <ChevronRight className="ml-1 h-4 w-4" />
+                  </Button>
+                </CardFooter>
+              </Card>
+            )})}
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="bg-background">
+        <div className="container">
+          <ContactForm />
+        </div>
+      </section>
+    </>
+  );
 }

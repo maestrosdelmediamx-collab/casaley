@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract background with brand colors",
+      "imageUrl": "https://images.unsplash.com/photo-1605362001336-f91645086f32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHJlZHxlbnwwfHx8fDE3NjIzODkyNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract red"
+    },
+    {
+      "id": "solutions-in-store",
+      "description": "A person shopping in a Chedraui store aisle",
+      "imageUrl": "https://images.unsplash.com/photo-1719427130796-bbcdf9f093fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZXRhaWwlMjBhaXNsZXxlbnwwfHx8fDE3NjIzODkyNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retail aisle"
+    },
+    {
+      "id": "solutions-digital",
+      "description": "A person using the Chedraui app on their smartphone",
+      "imageUrl": "https://images.unsplash.com/photo-1470434767159-ac7bf1b43351?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwaG9uZXxlbnwwfHx8fDE3NjIzNzE3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person phone"
+    },
+    {
+      "id": "audience",
+      "description": "A dashboard showing audience analytics",
+      "imageUrl": "https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRhJTIwYW5hbHl0aWNzfGVufDB8fHx8MTc2MjM2NjUyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data analytics"
+    },
+    {
+      "id": "article-1",
+      "description": "Image for 'De la inspiración a la compra' article",
+      "imageUrl": "https://images.unsplash.com/photo-1594488518065-832318c2405b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2hvcHBpbmclMjBjYXJ0fGVufDB8fHx8MTc2MjM0NTIyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping cart"
+    },
+    {
+      "id": "article-2",
+      "description": "Image for 'Maximizando el Hot Sale' article",
+      "imageUrl": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b25saW5lJTIwc2hvcHBpbmd8ZW58MHx8fHwxNzYyMzg5MjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "online shopping"
+    },
+    {
+      "id": "article-3",
+      "description": "Image for 'Nuevos formatos de publicidad In-Store' article",
+      "imageUrl": "https://images.unsplash.com/photo-1669122125288-f8a02e1af0f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdG9yZSUyMGludGVyaW9yfGVufDB8fHx8MTc2MjM4OTI1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "store interior"
+    },
+    {
+      "id": "article-4",
+      "description": "Image for 'El crecimiento del E-commerce en Supercito' article",
+      "imageUrl": "https://images.unsplash.com/photo-1584473457406-6240486418e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxncm9jZXJ5JTIwZGVsaXZlcnl8ZW58MHx8fHwxNzYyMzg5MjUxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grocery delivery"
+    }
+  ]
 }
