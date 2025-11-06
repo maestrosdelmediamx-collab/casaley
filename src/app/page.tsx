@@ -143,20 +143,20 @@ export default function Home() {
           src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
           alt="Supermercado"
           fill
-          className="object-cover opacity-20"
+          className="object-cover"
           priority
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
         <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
-          <div className="text-left">
-            <h1 className="text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl lg:text-5xl">
+          <div className="text-left space-y-6">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
               <span className="text-secondary"> en el momento correcto.</span>
             </h1>
-            <p className="mt-6 max-w-3xl mx-auto md:mx-0 text-lg md:text-xl text-foreground">
+            <p className="max-w-xl text-lg text-foreground md:text-xl">
               Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
             </p>
-            <div className="mt-10 flex justify-center md:justify-start gap-4">
+            <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg">
                 <Link href="#solutions">Nuestras Soluciones</Link>
               </Button>
@@ -198,7 +198,7 @@ export default function Home() {
       </section>
 
       <section id="solutions" className="bg-card">
-        <div className="container text-center">
+        <div className="container">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Un Ecosistema de Soluciones Omnicanal
@@ -277,7 +277,7 @@ export default function Home() {
       </section>
 
       <section id="audience" className="bg-background">
-        <div className="container text-center">
+        <div className="container">
           <div className="grid items-center gap-8 md:grid-cols-2 lg:gap-16">
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
@@ -312,7 +312,7 @@ export default function Home() {
       </section>
 
       <section id="insights" className="bg-card">
-        <div className="container text-center">
+        <div className="container">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Casos de estudio
