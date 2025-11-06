@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -127,22 +128,22 @@ export default function Home() {
   ];
 
   const adTypes = [
-    { icon: <ShoppingBasket className="w-8 h-8" />, name: 'Cabeceras' },
-    { icon: <MonitorPlay className="w-8 h-8" />, name: 'Pantallas' },
-    { icon: <Laptop className="w-8 h-8" />, name: 'Banners Web' },
-    { icon: <Mail className="w-8 h-8" />, name: 'Email' },
-    { icon: <Smartphone className="w-8 h-8" />, name: 'Notificaciones' },
-    { icon: <Users className="w-8 h-8" />, name: 'Activaciones' },
+    { icon: <ShoppingBasket className="w-8 h-8 text-primary" />, name: 'Cabeceras' },
+    { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Pantallas' },
+    { icon: <Laptop className="w-8 h-8 text-primary" />, name: 'Banners Web' },
+    { icon: <Mail className="w-8 h-8 text-primary" />, name: 'Email' },
+    { icon: <Smartphone className="w-8 h-8 text-primary" />, name: 'Notificaciones' },
+    { icon: <Users className="w-8 h-8 text-primary" />, name: 'Activaciones' },
   ];
 
   return (
     <>
-      <section className="relative bg-card">
+      <section className="relative bg-background">
         <Image
           src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
           alt="Supermercado"
           fill
-          className="object-cover opacity-20"
+          className="object-cover opacity-30"
           priority
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
