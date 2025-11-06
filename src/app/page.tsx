@@ -129,8 +129,9 @@ export default function Home() {
     <>
       <section className="relative h-[60vh] min-h-[400px] flex items-center justify-center text-center bg-primary/10">
         <div className="container z-10">
-          <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl lg:text-6xl">
-            Conecta tu marca con millones de clientes en el momento correcto.
+          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl lg:text-6xl">
+            <span className="text-primary">Conecta tu marca con millones de clientes</span>
+            <span className="text-secondary"> en el momento correcto.</span>
           </h1>
           <p className="mt-6 max-w-3xl mx-auto text-lg text-muted-foreground md:text-xl">
             Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
@@ -334,5 +335,3 @@ export default function Home() {
     </>
   );
 }
-
-    
