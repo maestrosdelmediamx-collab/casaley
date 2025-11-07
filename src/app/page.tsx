@@ -187,7 +187,7 @@ export default function Home() {
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
         <div className="absolute inset-0 bg-white/70"></div>
-        <div className="relative container mx-auto flex items-center min-h-[70vh]">
+        <div className="relative container w-full flex items-center min-h-[70vh]">
           <div className="w-full text-left space-y-6">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
