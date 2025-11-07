@@ -143,10 +143,11 @@ export default function Home() {
           src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
           alt="Supermercado"
           fill
-          className="object-cover"
+          className="object-cover opacity-40"
           priority
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
+        <div className="absolute inset-0 bg-white/70"></div>
         <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
           <div className="text-left space-y-6">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
