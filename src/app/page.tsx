@@ -320,14 +320,14 @@ export default function Home() {
             </div>
             <div className="space-y-6 text-left">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Nuestra Alianza Estratégica en DOOH
-              </h2>
-              <p className="text-lg text-muted-foreground">
-                Potenciamos nuestro alcance en publicidad exterior digital (DOOH) gracias a nuestra alianza con <span className="font-bold text-primary">Urban MP</span>.
-              </p>
-              <p className="text-muted-foreground">
-                  Esta sinergia nos permite ofrecer una red robusta y de gran impacto, que incluye pantallas en el interior de nuestras tiendas, en estacionamientos y en el transporte público (autobuses), asegurando que tu mensaje llegue a la audiencia correcta en múltiples puntos de contacto a lo largo de su día.
-              </p>
+                  Alianza Estratégica con Urban MP
+                </h2>
+                <p className="text-lg text-muted-foreground">
+                  Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span> gracias a nuestra alianza con <span className="font-bold text-primary">Urban MP</span>.
+                </p>
+                <p className="text-muted-foreground">
+                  Esta sinergia nos permite ofrecer una red robusta y de gran impacto en publicidad exterior digital (DOOH), asegurando que tu mensaje llegue a la audiencia correcta en múltiples puntos de contacto a lo largo de su día.
+                </p>
             </div>
           </div>
       </section>
