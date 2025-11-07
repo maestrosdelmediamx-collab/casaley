@@ -278,9 +278,34 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="audience" className="bg-background">
+       <section id="dooh-partner" className="bg-background">
         <div className="container grid md:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-video rounded-xl overflow-hidden">
+              <Image
+                src={PlaceHolderImages.find(p => p.id === 'partner-dooh')?.imageUrl!}
+                alt="Alianza con Urban MP"
+                fill
+                className="object-cover"
+                data-ai-hint={PlaceHolderImages.find(p => p.id === 'partner-dooh')?.imageHint}
+              />
+            </div>
+            <div className="space-y-6 text-left">
+                <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                Nuestra Alianza Estratégica en DOOH
+              </h2>
+              <p className="text-lg text-muted-foreground">
+                Potenciamos nuestro alcance en publicidad exterior digital (DOOH) gracias a nuestra alianza con <span className="font-bold text-primary">Urban MP</span>.
+              </p>
+              <p className="text-muted-foreground">
+                  Esta sinergia nos permite ofrecer una red robusta y de gran impacto, que incluye pantallas en el interior de nuestras tiendas, en estacionamientos y en el transporte público (autobuses), asegurando que tu mensaje llegue a la audiencia correcta en múltiples puntos de contacto a lo largo de su día.
+              </p>
+            </div>
+          </div>
+      </section>
+
+      <section id="audience" className="bg-card">
+        <div className="container grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative aspect-video rounded-xl overflow-hidden md:order-last">
               <Image
                 src={PlaceHolderImages.find(p => p.id === 'audience')?.imageUrl!}
                 alt="Audiencias y data"
@@ -289,7 +314,7 @@ export default function Home() {
                 data-ai-hint={PlaceHolderImages.find(p => p.id === 'audience')?.imageHint}
               />
             </div>
-            <div className="space-y-6 text-left">
+            <div className="space-y-6 text-left md:order-first">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 Audiencias e Inteligencia
               </h2>
@@ -311,7 +336,7 @@ export default function Home() {
           </div>
       </section>
 
-      <section id="insights" className="bg-card">
+      <section id="insights" className="bg-background">
         <div className="container">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
@@ -351,7 +376,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="bg-background">
+      <section id="contact" className="bg-card">
         <div className="container">
           <AdCalculator />
         </div>
@@ -359,5 +384,5 @@ export default function Home() {
     </>
   );
 }
-
+    
     
