@@ -148,13 +148,13 @@ export default function Home() {
   ];
 
   const adTypes = [
-    { icon: <ShoppingBasket className="w-8 h-8 text-primary" />, name: 'Cabeceras' },
-    { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Pantallas' },
-    { icon: <Laptop className="w-8 h-8 text-primary" />, name: 'Banners Web' },
-    { icon: <Mail className="w-8 h-8 text-primary" />, name: 'Escaparate' },
-    { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
-    { icon: <Users className="w-8 h-8 text-primary" />, name: 'Activaciones' },
-    { icon: <Bus className="w-8 h-8 text-primary" />, name: 'Anuncio en Buses' },
+    { icon: <ShoppingBasket className="w-8 h-8 text-white" />, name: 'Cabeceras' },
+    { icon: <MonitorPlay className="w-8 h-8 text-white" />, name: 'Pantallas' },
+    { icon: <Laptop className="w-8 h-8 text-white" />, name: 'Banners Web' },
+    { icon: <Mail className="w-8 h-8 text-white" />, name: 'Escaparate' },
+    { icon: <MonitorPlay className="w-8 h-8 text-white" />, name: 'Tele en punto de venta' },
+    { icon: <Users className="w-8 h-8 text-white" />, name: 'Activaciones' },
+    { icon: <Bus className="w-8 h-8 text-white" />, name: 'Anuncio en Buses' },
   ];
   
   const successStats = [
@@ -177,18 +177,18 @@ export default function Home() {
 
   return (
     <>
-      <section className="relative bg-card">
+      <section className="relative bg-card overflow-hidden">
         <Image
           src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
           alt="Supermercado"
           fill
-          className="object-cover opacity-40"
+          className="object-cover opacity-20"
           priority
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
-        <div className="absolute inset-0 bg-white/70"></div>
-        <div className="relative container w-full flex items-center min-h-[70vh]">
-          <div className="w-full text-left space-y-6">
+         <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
+        <div className="relative container grid md:grid-cols-2 items-center min-h-[70vh]">
+          <div className="space-y-6 text-left">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
               <span className="text-secondary"> en el momento correcto.</span>
@@ -204,6 +204,9 @@ export default function Home() {
                 <Link href="#contact">Contactar Ventas</Link>
               </Button>
             </div>
+          </div>
+           <div className="hidden md:flex justify-center">
+             <AdCarousel adTypes={adTypes} />
           </div>
         </div>
       </section>
