@@ -15,6 +15,7 @@ import {
   Database,
   LineChart,
   ChevronRight,
+  Bus,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -134,6 +135,7 @@ export default function Home() {
     { icon: <Mail className="w-8 h-8 text-primary" />, name: 'Escaparate' },
     { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
     { icon: <Users className="w-8 h-8 text-primary" />, name: 'Activaciones' },
+    { icon: <Bus className="w-8 h-8 text-primary" />, name: 'Anuncio en Buses' },
   ];
 
   return (
