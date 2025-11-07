@@ -18,6 +18,9 @@ import {
   Bus,
   MousePointerClick,
   Route,
+  TrendingUp,
+  DollarSign,
+  ClipboardCheck,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -152,6 +155,24 @@ export default function Home() {
     { icon: <MonitorPlay className="w-8 h-8 text-primary" />, name: 'Tele en punto de venta' },
     { icon: <Users className="w-8 h-8 text-primary" />, name: 'Activaciones' },
     { icon: <Bus className="w-8 h-8 text-primary" />, name: 'Anuncio en Buses' },
+  ];
+  
+  const successStats = [
+    {
+      icon: <TrendingUp className="h-8 w-8 text-secondary" />,
+      value: "+25%",
+      label: "Aumento en solicitudes de inscripción",
+    },
+    {
+      icon: <Users className="h-8 w-8 text-secondary" />,
+      value: "+15M",
+      label: "Impactos totales de campaña",
+    },
+    {
+      icon: <ClipboardCheck className="h-8 w-8 text-secondary" />,
+      value: "80%",
+      label: "de la audiencia alcanzada eran familias",
+    },
   ];
 
   return (
@@ -384,7 +405,46 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="contact" className="bg-card">
+      <section id="success-story" className="bg-card">
+        <div className="container grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative aspect-video rounded-xl overflow-hidden">
+              <Image
+                src={PlaceHolderImages.find(p => p.id === 'success-story-university')?.imageUrl!}
+                alt="Caso de éxito de universidad"
+                fill
+                className="object-cover"
+                data-ai-hint={PlaceHolderImages.find(p => p.id === 'success-story-university')?.imageHint}
+              />
+            </div>
+            <div className="space-y-6">
+                <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+                  Caso de Éxito: Universidad Privada Aumenta su Matrícula
+                </h2>
+                <div className="space-y-4">
+                    <div>
+                        <h4 className="font-bold text-primary">El Reto</h4>
+                        <p className="text-muted-foreground">Una prestigiosa universidad privada buscaba incrementar su número de inscripciones para el nuevo ciclo escolar, llegando a familias con hijos en edad universitaria.</p>
+                    </div>
+                    <div>
+                        <h4 className="font-bold text-primary">La Solución Omnicanal</h4>
+                        <p className="text-muted-foreground">Se diseñó una campaña de 3 meses con una inversión de $150,000 MXN, combinando DOOH en autobuses y tiendas Chedraui con segmentación digital precisa para alcanzar a los padres de familia, principales tomadores de decisión.</p>
+                    </div>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
+                  {successStats.map((stat, index) => (
+                    <div key={index} className="bg-background p-4 rounded-lg">
+                      <div className="flex justify-center mb-2">{stat.icon}</div>
+                      <p className="font-bold text-xl">{stat.value}</p>
+                      <p className="text-sm text-muted-foreground">{stat.label}</p>
+                    </div>
+                  ))}
+                </div>
+            </div>
+          </div>
+      </section>
+
+      <section id="contact" className="bg-background">
         <div className="container">
           <AdCalculator />
         </div>
