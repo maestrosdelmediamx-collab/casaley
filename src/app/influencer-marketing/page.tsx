@@ -1,5 +1,14 @@
 import Image from "next/image";
-import { Handshake, Megaphone, BarChart, Users, Star } from "lucide-react";
+import {
+  Handshake,
+  Megaphone,
+  BarChart,
+  Users,
+  Star,
+  Search,
+  Rocket,
+  ClipboardList,
+} from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import {
   Card,
@@ -35,6 +44,33 @@ export default function InfluencerMarketingPage() {
       title: "Resultados Medibles",
       description:
         "Analiza el rendimiento de tus campañas con métricas claras de engagement e impacto en ventas.",
+    },
+  ];
+
+  const processSteps = [
+    {
+      icon: <Search className="h-8 w-8 text-secondary" />,
+      title: "1. Estrategia y Planificación",
+      description:
+        "Entendemos tus objetivos de marca para diseñar una estrategia de influencer marketing a medida.",
+    },
+    {
+      icon: <Users className="h-8 w-8 text-secondary" />,
+      title: "2. Selección de Influencers",
+      description:
+        "Identificamos y seleccionamos a los perfiles más adecuados de nuestra red para tu campaña.",
+    },
+    {
+      icon: <Rocket className="h-8 w-8 text-secondary" />,
+      title: "3. Ejecución de Campaña",
+      description:
+        "Coordinamos la creación de contenido y la ejecución de la campaña en las plataformas seleccionadas.",
+    },
+    {
+      icon: <ClipboardList className="h-8 w-8 text-secondary" />,
+      title: "4. Medición y Reporte",
+      description:
+        "Analizamos los resultados y te entregamos un reporte detallado del impacto y ROI de la campaña.",
     },
   ];
 
@@ -119,6 +155,32 @@ export default function InfluencerMarketingPage() {
                 <CardContent className="space-y-2">
                   <CardTitle className="text-xl">{benefit.title}</CardTitle>
                   <p className="text-muted-foreground">{benefit.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="process" className="bg-background">
+        <div className="container text-center">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Nuestro Proceso Simplificado
+            </h2>
+            <p className="mt-4 text-lg text-muted-foreground">
+              Te acompañamos en cada paso para asegurar el éxito de tu campaña.
+            </p>
+          </div>
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {processSteps.map((step, index) => (
+              <Card key={index} className="text-center">
+                <CardHeader>
+                  <div className="flex justify-center">{step.icon}</div>
+                </CardHeader>
+                <CardContent className="space-y-2">
+                  <CardTitle className="text-xl">{step.title}</CardTitle>
+                  <p className="text-muted-foreground">{step.description}</p>
                 </CardContent>
               </Card>
             ))}
