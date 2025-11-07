@@ -174,17 +174,25 @@ export default function Home() {
       label: "de la audiencia alcanzada eran familias",
     },
   ];
+  
+  const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
+  const digitalSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-digital');
+  const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-in-store');
+  const partnerDoohImage = PlaceHolderImages.find(p => p.id === 'partner-dooh');
+  const audienceImage = PlaceHolderImages.find(p => p.id === 'audience');
+  const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
+
 
   return (
     <>
       <section className="relative bg-card overflow-hidden">
         <Image
-          src={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageUrl!}
+          src={heroImage?.imageUrl!}
           alt="Supermercado"
           fill
           className="object-cover opacity-20"
           priority
-          data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
+          data-ai-hint={heroImage?.imageHint}
         />
          <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
         <div className="relative container grid md:grid-cols-2 items-center min-h-[70vh]">
@@ -252,11 +260,11 @@ export default function Home() {
           <div className="grid items-center gap-12 md:grid-cols-2">
             <div className="relative aspect-video rounded-xl overflow-hidden md:order-last">
               <Image
-                src={PlaceHolderImages.find(p => p.id === 'solutions-digital')?.imageUrl!}
+                src={digitalSolutionsImage?.imageUrl!}
                 alt="Publicidad digital en Chedraui"
                 fill
                 className="object-cover"
-                data-ai-hint={PlaceHolderImages.find(p => p.id === 'solutions-digital')?.imageHint}
+                data-ai-hint={digitalSolutionsImage?.imageHint}
               />
             </div>
             <div className="space-y-6 text-left md:order-first">
@@ -282,11 +290,11 @@ export default function Home() {
           <div className="grid items-center gap-12 md:grid-cols-2">
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
-                src={PlaceHolderImages.find(p => p.id === 'solutions-in-store')?.imageUrl!}
+                src={inStoreSolutionsImage?.imageUrl!}
                 alt="Publicidad en tienda Chedraui"
                 fill
                 className="object-cover"
-                data-ai-hint={PlaceHolderImages.find(p => p.id === 'solutions-in-store')?.imageHint}
+                data-ai-hint={inStoreSolutionsImage?.imageHint}
               />
             </div>
             <div className="space-y-6 text-left">
@@ -314,11 +322,11 @@ export default function Home() {
         <div className="container grid md:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
-                src={PlaceHolderImages.find(p => p.id === 'partner-dooh')?.imageUrl!}
+                src={partnerDoohImage?.imageUrl!}
                 alt="Alianza con Urban MP"
                 fill
                 className="object-cover"
-                data-ai-hint={PlaceHolderImages.find(p => p.id === 'partner-dooh')?.imageHint}
+                data-ai-hint={partnerDoohImage?.imageHint}
               />
             </div>
             <div className="space-y-6 text-left">
@@ -339,11 +347,11 @@ export default function Home() {
         <div className="container grid md:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-video rounded-xl overflow-hidden order-last">
               <Image
-                src={PlaceHolderImages.find(p => p.id === 'audience')?.imageUrl!}
+                src={audienceImage?.imageUrl!}
                 alt="Audiencias y data"
                 fill
                 className="object-cover"
-                data-ai-hint={PlaceHolderImages.find(p => p.id === 'audience')?.imageHint}
+                data-ai-hint={audienceImage?.imageHint}
               />
             </div>
             <div className="space-y-6 text-left">
@@ -412,11 +420,11 @@ export default function Home() {
         <div className="container grid md:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
-                src={PlaceHolderImages.find(p => p.id === 'success-story-university')?.imageUrl!}
+                src={successStoryImage?.imageUrl!}
                 alt="Caso de éxito de universidad"
                 fill
                 className="object-cover"
-                data-ai-hint={PlaceHolderImages.find(p => p.id === 'success-story-university')?.imageHint}
+                data-ai-hint={successStoryImage?.imageHint}
               />
             </div>
             <div className="space-y-6">
@@ -464,5 +472,6 @@ export default function Home() {
     </>
   );
 }
+    
     
     

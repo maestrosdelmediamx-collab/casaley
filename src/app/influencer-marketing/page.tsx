@@ -73,23 +73,20 @@ export default function InfluencerMarketingPage() {
         "Analizamos los resultados y te entregamos un reporte detallado del impacto y ROI de la campaña.",
     },
   ];
+  
+  const heroImage = PlaceHolderImages.find((p) => p.id === "influencer-hero");
+  const collaborationImage = PlaceHolderImages.find((p) => p.id === "influencer-collaboration");
 
   return (
     <>
       <section className="relative bg-card">
         <Image
-          src={
-            PlaceHolderImages.find((p) => p.id === "influencer-hero")
-              ?.imageUrl!
-          }
+          src={heroImage?.imageUrl!}
           alt="Influencer Marketing"
           fill
           className="object-cover opacity-40"
           priority
-          data-ai-hint={
-            PlaceHolderImages.find((p) => p.id === "influencer-hero")
-              ?.imageHint
-          }
+          data-ai-hint={heroImage?.imageHint}
         />
         <div className="absolute inset-0 bg-white/70"></div>
         <div className="relative container mx-auto text-center py-24 md:py-32">
@@ -120,17 +117,11 @@ export default function InfluencerMarketingPage() {
             </div>
             <div className="relative aspect-video rounded-xl overflow-hidden">
                 <Image
-                    src={
-                        PlaceHolderImages.find((p) => p.id === "influencer-collaboration")
-                        ?.imageUrl!
-                    }
+                    src={collaborationImage?.imageUrl!}
                     alt="Colaboración con Influencers"
                     fill
                     className="object-cover"
-                    data-ai-hint={
-                        PlaceHolderImages.find((p) => p.id === "influencer-collaboration")
-                        ?.imageHint
-                    }
+                    data-ai-hint={collaborationImage?.imageHint}
                 />
             </div>
         </div>
@@ -190,3 +181,5 @@ export default function InfluencerMarketingPage() {
     </>
   );
 }
+
+    
