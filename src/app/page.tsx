@@ -427,7 +427,16 @@ export default function Home() {
                     </div>
                     <div>
                         <h4 className="font-bold text-primary">La Solución Omnicanal</h4>
-                        <p className="text-muted-foreground">Se diseñó una campaña de 3 meses con una inversión de $150,000 MXN, combinando DOOH en autobuses y tiendas Chedraui con segmentación digital precisa para alcanzar a los padres de familia, principales tomadores de decisión.</p>
+                        <p className="text-muted-foreground">Se diseñó una campaña de 3 meses con una inversión de $150,000 MXN, combinando formatos digitales y en tienda para alcanzar a los padres de familia, principales tomadores de decisión.</p>
+                        <div className="mt-4 space-y-2 text-sm">
+                            <h5 className="font-semibold">Formatos Utilizados:</h5>
+                            <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                                <li>DOOH en autobuses y tiendas Chedraui.</li>
+                                <li>Display Ads (banners) en chedraui.com.mx.</li>
+                                <li>Email marketing a segmentos de ‘Mi Chedraui’.</li>
+                                <li>Activaciones y sampling en tiendas clave.</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
 
