@@ -12,11 +12,11 @@ import {
 import { Logo } from "@/components/logo";
 
 const navLinks = [
-  { href: "#solutions", label: "Nuestras Soluciones" },
-  { href: "#audience", label: "Audiencias" },
+  { href: "/#solutions", label: "Nuestras Soluciones" },
+  { href: "/#audience", label: "Audiencias" },
   { href: "/influencer-marketing", label: "Influencer Marketing" },
-  { href: "#about", label: "¿Quiénes Somos?" },
-  { href: "#contact", label: "Contacto" },
+  { href: "/#about", label: "¿Quiénes Somos?" },
+  { href: "/#contact", label: "Contacto" },
 ];
 
 export function Header() {
@@ -57,7 +57,7 @@ export function Header() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="text-lg font-medium transition-colors hover:text-primary"
+                    className="text-lg font-medium transition-colors hover:text-primary p-2"
                   >
                     {link.label}
                   </Link>
@@ -76,3 +76,5 @@ export function Header() {
     </header>
   );
 }
+
+    

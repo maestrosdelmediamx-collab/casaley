@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Image from "next/image";
 import {
   Card,
   CardContent,
@@ -15,7 +14,6 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Eye, Smartphone, Store, Mail, Forward, MapPin, Search, Bell, FileText, ShoppingBasket, MonitorPlay, ArrowRightLeft, Users } from "lucide-react";
-import { Switch } from "./ui/switch";
 
 const adSpaces = [
   {
@@ -209,3 +207,5 @@ Me interesa una campaña con los siguientes detalles:
     </Card>
   );
 }
+
+    

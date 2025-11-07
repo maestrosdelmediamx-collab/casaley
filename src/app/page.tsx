@@ -10,16 +10,14 @@ import {
   MonitorPlay,
   Laptop,
   Mail,
-  Smartphone,
+  MousePointerClick,
   Target,
   Database,
   LineChart,
   ChevronRight,
   Bus,
-  MousePointerClick,
   Route,
   TrendingUp,
-  DollarSign,
   ClipboardCheck,
 } from "lucide-react";
 
@@ -194,7 +192,7 @@ export default function Home() {
           priority
           data-ai-hint={heroImage?.imageHint}
         />
-         <div className="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"></div>
+         <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
         <div className="relative container grid md:grid-cols-2 items-center min-h-[70vh]">
           <div className="space-y-6 text-left">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
@@ -229,7 +227,7 @@ export default function Home() {
               La escala de Grupo Chedraui a tu disposición.
             </p>
           </div>
-          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
             {stats.map((stat, index) => (
               <Card key={index} className="text-center">
                 <CardContent className="pt-6">
@@ -331,10 +329,10 @@ export default function Home() {
             </div>
             <div className="space-y-6 text-left">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                  Alianza Estratégica con Urban MP
+                  Alianza estratégica con Urban MP
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span> gracias a nuestra alianza con <span className="font-bold text-primary">Urban MP</span>.
+                  Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span>.
                 </p>
                 <p className="text-muted-foreground">
                   Esta sinergia nos permite ofrecer una red robusta y de gran impacto en publicidad exterior digital (DOOH), asegurando que tu mensaje llegue a la audiencia correcta en múltiples puntos de contacto a lo largo de su día.
@@ -474,4 +472,6 @@ export default function Home() {
 }
     
     
+    
+
     

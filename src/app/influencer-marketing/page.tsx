@@ -1,6 +1,5 @@
 import Image from "next/image";
 import {
-  Handshake,
   Megaphone,
   BarChart,
   Users,
@@ -88,7 +87,7 @@ export default function InfluencerMarketingPage() {
           priority
           data-ai-hint={heroImage?.imageHint}
         />
-        <div className="absolute inset-0 bg-white/70"></div>
+        <div className="absolute inset-0 bg-background/70"></div>
         <div className="relative container mx-auto text-center py-24 md:py-32">
           <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
             Marketing de Influencers
