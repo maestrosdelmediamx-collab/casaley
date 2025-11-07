@@ -14,7 +14,7 @@ import { Logo } from "@/components/logo";
 const navLinks = [
   { href: "#solutions", label: "Nuestras Soluciones" },
   { href: "#audience", label: "Audiencias" },
-  { href: "#insights", label: "Inteligencia" },
+  { href: "/influencer-marketing", label: "Influencer Marketing" },
   { href: "#about", label: "¿Quiénes Somos?" },
   { href: "#contact", label: "Contacto" },
 ];
