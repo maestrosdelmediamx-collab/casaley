@@ -17,6 +17,7 @@ import {
   ChevronRight,
   Bus,
   MousePointerClick,
+  Route,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -41,18 +42,28 @@ export default function Home() {
     },
     {
       icon: <Store className="h-10 w-10 text-secondary" />,
-      value: "+1,000",
+      value: "+400",
       label: "Puntos de Venta",
     },
     {
       icon: <Users className="h-10 w-10 text-secondary" />,
-      value: "+700M",
+      value: "+600M",
       label: "Clientes Anuales",
     },
     {
       icon: <TabletSmartphone className="h-10 w-10 text-secondary" />,
       value: "+10M",
       label: "Usuarios Digitales",
+    },
+    {
+      icon: <Route className="h-10 w-10 text-secondary" />,
+      value: "+2,000",
+      label: "Rutas Urbanas",
+    },
+    {
+      icon: <Users className="h-10 w-10 text-secondary" />,
+      value: "+1.5M",
+      label: "Pasajeros Diarios",
     },
   ];
 
@@ -155,16 +166,16 @@ export default function Home() {
           data-ai-hint={PlaceHolderImages.find(p => p.id === 'hero-mall-screen')?.imageHint}
         />
         <div className="absolute inset-0 bg-white/70"></div>
-        <div className="relative grid md:grid-cols-2 items-center min-h-[70vh] container mx-auto">
-          <div className="text-left space-y-6">
-            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl text-left">
+        <div className="relative container mx-auto flex items-center min-h-[70vh]">
+          <div className="w-full text-left space-y-6">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
               <span className="text-primary">Conecta tu marca con millones de clientes</span>
               <span className="text-secondary"> en el momento correcto.</span>
             </h1>
-            <p className="max-w-xl text-lg text-foreground md:text-xl text-left">
+            <p className="max-w-xl text-lg text-foreground md:text-xl">
               Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-start">
+            <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg">
                 <Link href="#solutions">Nuestras Soluciones</Link>
               </Button>
@@ -172,9 +183,6 @@ export default function Home() {
                 <Link href="#contact">Contactar Ventas</Link>
               </Button>
             </div>
-          </div>
-          <div className="hidden md:flex justify-center">
-            <AdCarousel adTypes={adTypes} />
           </div>
         </div>
       </section>
@@ -189,7 +197,7 @@ export default function Home() {
               La escala de Grupo Chedraui a tu disposición.
             </p>
           </div>
-          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {stats.map((stat, index) => (
               <Card key={index} className="text-center">
                 <CardContent className="pt-6">
@@ -305,7 +313,7 @@ export default function Home() {
 
       <section id="audience" className="bg-card">
         <div className="container grid md:grid-cols-2 gap-12 items-center">
-            <div className="relative aspect-video rounded-xl overflow-hidden md:order-last">
+            <div className="relative aspect-video rounded-xl overflow-hidden order-last">
               <Image
                 src={PlaceHolderImages.find(p => p.id === 'audience')?.imageUrl!}
                 alt="Audiencias y data"
@@ -314,7 +322,7 @@ export default function Home() {
                 data-ai-hint={PlaceHolderImages.find(p => p.id === 'audience')?.imageHint}
               />
             </div>
-            <div className="space-y-6 text-left md:order-first">
+            <div className="space-y-6 text-left">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                 Audiencias e Inteligencia
               </h2>
