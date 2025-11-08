@@ -102,7 +102,9 @@ Me interesa una campaña con los siguientes detalles:
   return (
     <Card className="w-full max-w-5xl mx-auto">
       <CardHeader className="text-center">
-        <CardTitle className="text-3xl">Calcula el Impacto de tu Campaña</CardTitle>
+        <CardTitle className="text-3xl mx-auto">
+          <span className="typewriter">Calcula el Impacto de tu Campaña</span>
+        </CardTitle>
         <CardDescription>
           Estima el alcance potencial de tu inversión publicitaria con Chedraui Media.
         </CardDescription>
@@ -207,5 +209,3 @@ Me interesa una campaña con los siguientes detalles:
     </Card>
   );
 }
-
-    
