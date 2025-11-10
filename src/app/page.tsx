@@ -45,32 +45,32 @@ import { AdCarousel } from "@/components/ad-carousel";
 export default function Home() {
   const stats = [
     {
-      icon: <Trophy className="h-10 w-10 text-secondary" />,
+      icon: <Trophy className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
       value: "Top 3",
       label: "Retailer en México",
     },
     {
-      icon: <Store className="h-10 w-10 text-secondary" />,
+      icon: <Store className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
       value: "+400",
       label: "Puntos de Venta",
     },
     {
-      icon: <Users className="h-10 w-10 text-secondary" />,
+      icon: <Users className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
       value: "+600M",
       label: "Clientes Anuales",
     },
     {
-      icon: <TabletSmartphone className="h-10 w-10 text-secondary" />,
+      icon: <TabletSmartphone className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-1-10" />,
       value: "+10M",
       label: "Usuarios Digitales",
     },
     {
-      icon: <Route className="h-10 w-10 text-secondary" />,
+      icon: <Route className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
       value: "+2,000",
       label: "Rutas Urbanas",
     },
     {
-      icon: <Users className="h-10 w-10 text-secondary" />,
+      icon: <Users className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
       value: "+1.5M",
       label: "Pasajeros Diarios",
     },
@@ -257,10 +257,10 @@ export default function Home() {
           </div>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
             {stats.map((stat, index) => (
-              <Card key={index} className="text-center">
+              <Card key={index} className="text-center group">
                 <CardContent className="pt-6">
                   <div className="flex justify-center">{stat.icon}</div>
-                  <p className="mt-4 text-4xl font-bold text-foreground">
+                  <p className="mt-4 text-3xl font-bold text-foreground">
                     {stat.value}
                   </p>
                   <p className="mt-1 text-muted-foreground">{stat.label}</p>
@@ -489,3 +489,4 @@ export default function Home() {
     
 
     
+
