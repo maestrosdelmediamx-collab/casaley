@@ -247,7 +247,7 @@ export default function Home() {
         <div className="container space-y-16">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Un Ecosistema de Soluciones Omnicanal
+              Soluciones Publicitarias de Casa Ley
             </h2>
             <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
               Desde el pasillo de la tienda hasta la palma de su mano, conecta con tus clientes en cada punto de contacto de su journey de compra.
