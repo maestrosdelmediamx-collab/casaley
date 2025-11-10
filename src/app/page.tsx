@@ -35,7 +35,7 @@ import {
   Rocket,
   Flag,
   Repeat,
-  BarChart,
+  BarChart3,
   Target,
 } from "lucide-react";
 import {
@@ -277,7 +277,6 @@ export default function Home() {
   ];
   
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
-  const digitalSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-digital');
   const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-in-store');
   const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
 
@@ -424,7 +423,13 @@ export default function Home() {
           </div>
           <Timeline>
             {timelineSteps.map((step, index) => (
-              <TimelineItem key={index} iconName={step.icon} title={step.title} description={step.description} />
+              <TimelineItem 
+                key={index} 
+                iconName={step.icon as any} 
+                title={step.title} 
+                description={step.description}
+                index={index}
+              />
             ))}
           </Timeline>
         </div>
