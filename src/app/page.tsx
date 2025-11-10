@@ -90,12 +90,12 @@ export default function Home() {
     {
       icon: <Laptop className="h-6 w-6 text-secondary" />,
       title: "Banners y Pop-ups",
-      description: "Posiciona tu marca en chedraui.com.mx y la App con anuncios destacados en home, categorías y resultados de búsqueda.",
+      description: "Posiciona tu marca en casaley.com.mx y la App con anuncios destacados en home, categorías y resultados de búsqueda.",
     },
     {
       icon: <Mail className="h-6 w-6 text-secondary" />,
       title: "Email Marketing Directo",
-      description: "Comunica tus promociones a la base de datos segmentada del programa de lealtad Mi Chedraui.",
+      description: "Comunica tus promociones a la base de datos segmentada del programa de lealtad Mi Casa Ley.",
     },
     {
       icon: <MousePointerClick className="h-6 w-6 text-secondary" />,
@@ -112,8 +112,8 @@ export default function Home() {
     },
     {
       icon: <Database className="h-8 w-8 text-secondary" />,
-      title: "Data de 'Mi Chedraui'",
-      description: "Aprovecha los insights del programa de lealtad más grande de México.",
+      title: "Data de 'Mi Casa Ley'",
+      description: "Aprovecha los insights del programa de lealtad.",
     },
     {
       icon: <LineChart className="h-8 w-8 text-secondary" />,
@@ -125,17 +125,17 @@ export default function Home() {
   const articles = [
     {
       id: "article-1",
-      title: "De la inspiración a la compra: El poder de la data de 'Mi Chedraui'",
+      title: "De la inspiración a la compra: El poder de la data de 'Mi Casa Ley'",
       description: "Descubre cómo los datos transforman el viaje del consumidor.",
     },
     {
       id: "article-2",
-      title: "Maximizando el 'Hot Sale': Estrategias omnicanal en Chedraui",
+      title: "Maximizando el 'Hot Sale': Estrategias omnicanal en Casa Ley",
       description: "Prepara tus campañas para el evento de e-commerce más grande.",
     },
     {
       id: "article-3",
-      title: "Nuevos formatos de publicidad In-Store en Chedraui Selecto",
+      title: "Nuevos formatos de publicidad In-Store en Casa Ley Selecto",
       description: "Conoce las innovadoras formas de conectar con el cliente premium.",
     },
     {
@@ -200,7 +200,7 @@ export default function Home() {
               <span className="text-secondary"> en el momento correcto.</span>
             </h1>
             <p className="max-w-xl text-lg text-foreground md:text-xl">
-              Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.
+              Somos la plataforma de Retail Media Omnicanal de Grupo Casa Ley.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button asChild size="lg">
@@ -224,7 +224,7 @@ export default function Home() {
               Nuestro Alcance en Números
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              La escala de Grupo Chedraui a tu disposición.
+              La escala de Grupo Casa Ley a tu disposición.
             </p>
           </div>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
@@ -259,7 +259,7 @@ export default function Home() {
             <div className="relative aspect-video rounded-xl overflow-hidden md:order-last">
               <Image
                 src={digitalSolutionsImage?.imageUrl!}
-                alt="Publicidad digital en Chedraui"
+                alt="Publicidad digital en Casa Ley"
                 fill
                 className="object-cover"
                 data-ai-hint={digitalSolutionsImage?.imageHint}
@@ -289,7 +289,7 @@ export default function Home() {
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
                 src={inStoreSolutionsImage?.imageUrl!}
-                alt="Publicidad en tienda Chedraui"
+                alt="Publicidad en tienda Casa Ley"
                 fill
                 className="object-cover"
                 data-ai-hint={inStoreSolutionsImage?.imageHint}
@@ -298,7 +298,7 @@ export default function Home() {
             <div className="space-y-6 text-left">
               <h3 className="text-2xl font-bold text-primary">Soluciones en Tienda (Offline)</h3>
               <p className="text-muted-foreground">
-                Captura la atención de los compradores con formatos de alto impacto en el punto de venta. Chedraui Media te ayuda a estar presente en el momento clave de la decisión de compra.
+                Captura la atención de los compradores con formatos de alto impacto en el punto de venta. Casa Ley Media te ayuda a estar presente en el momento clave de la decisión de compra.
               </p>
               <ul className="space-y-4">
                 {inStoreSolutions.map((solution, index) => (
@@ -357,7 +357,7 @@ export default function Home() {
                 Audiencias e Inteligencia
               </h2>
               <p className="text-lg text-muted-foreground">
-                Utilizamos el poder de nuestra first-party data del programa de lealtad 'Mi Chedraui' para que conectes con el cliente ideal.
+                Utilizamos el poder de nuestra first-party data del programa de lealtad 'Mi Casa Ley' para que conectes con el cliente ideal.
               </p>
               <div className="space-y-4">
                 {audienceFeatures.map((feature, index) => (
@@ -440,9 +440,9 @@ export default function Home() {
                         <div className="mt-4 space-y-2 text-sm">
                             <h5 className="font-semibold">Formatos Utilizados:</h5>
                             <ul className="list-disc list-inside text-muted-foreground space-y-1">
-                                <li>DOOH en autobuses y tiendas Chedraui.</li>
-                                <li>Display Ads (banners) en chedraui.com.mx.</li>
-                                <li>Email marketing a segmentos de ‘Mi Chedraui’.</li>
+                                <li>DOOH en autobuses y tiendas Casa Ley.</li>
+                                <li>Display Ads (banners) en casaley.com.mx.</li>
+                                <li>Email marketing a segmentos de ‘Mi Casa Ley’.</li>
                                 <li>Activaciones y sampling en tiendas clave.</li>
                             </ul>
                         </div>

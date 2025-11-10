@@ -5,8 +5,8 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 
 export const metadata: Metadata = {
-  title: 'Chedraui Media | Retail Media Omnicanal',
-  description: 'Somos la plataforma de Retail Media Omnicanal de Grupo Chedraui.',
+  title: 'Casa Ley Media | Retail Media Omnicanal',
+  description: 'Somos la plataforma de Retail Media Omnicanal de Grupo Casa Ley.',
 };
 
 export default function RootLayout({

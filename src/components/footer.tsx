@@ -9,7 +9,7 @@ export function Footer() {
           <div className="flex flex-col gap-4">
             <Logo />
             <p className="text-sm text-muted-foreground max-w-xs">
-              La plataforma de Retail Media Omnicanal de Grupo Chedraui para conectar tu marca con millones de clientes.
+              La plataforma de Retail Media Omnicanal de Grupo Casa Ley para conectar tu marca con millones de clientes.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3">
@@ -41,7 +41,7 @@ export function Footer() {
         </div>
         <div className="mt-8 border-t pt-8">
           <p className="text-sm text-muted-foreground text-center">
-            &copy; {new Date().getFullYear()} Grupo Chedraui. Todos los derechos reservados.
+            &copy; {new Date().getFullYear()} Grupo Casa Ley. Todos los derechos reservados.
           </p>
         </div>
       </div>

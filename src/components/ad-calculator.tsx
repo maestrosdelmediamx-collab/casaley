@@ -42,7 +42,7 @@ const adSpaces = [
     type: "Publicidad Exterior (DOOH)",
     icon: <MonitorPlay className="w-5 h-5 mr-2 text-primary" />,
     options: [
-      { id: "dooh_chedraui", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "dooh_casaley", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   }
@@ -86,7 +86,7 @@ export function AdCalculator() {
       .map(o => o.name)
       .join(', ');
 
-    const message = `¡Hola Chedraui Media!
+    const message = `¡Hola Casa Ley Media!
 Me interesa una campaña con los siguientes detalles:
 - Nombre: ${name}
 - Empresa: ${company}
@@ -106,7 +106,7 @@ Me interesa una campaña con los siguientes detalles:
           <span className="typewriter">Calcula el Impacto de tu Campaña</span>
         </CardTitle>
         <CardDescription>
-          Estima el alcance potencial de tu inversión publicitaria con Chedraui Media.
+          Estima el alcance potencial de tu inversión publicitaria con Casa Ley Media.
         </CardDescription>
       </CardHeader>
       <CardContent className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">

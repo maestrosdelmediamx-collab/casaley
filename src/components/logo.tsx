@@ -7,7 +7,7 @@ export function Logo({ className }: { className?: string }) {
       viewBox="0 0 160 40"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="Chedraui Media"
+      aria-label="Casa Ley Media"
     >
       <text
         x="0"
@@ -17,7 +17,7 @@ export function Logo({ className }: { className?: string }) {
         fontWeight="bold"
         fill="hsl(var(--primary))"
       >
-        Chedraui
+        Casa Ley
       </text>
       <text
         x="108"

@@ -8,13 +8,13 @@
     },
     {
       "id": "solutions-in-store",
-      "description": "A person shopping in a Chedraui store aisle",
+      "description": "A person shopping in a Casa Ley store aisle",
       "imageUrl": "https://images.unsplash.com/photo-1578916171728-46686eac8d58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdXBlcm1hcmtldHxlbnwwfHx8fDE3NjIzOTI3NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "retail aisle"
     },
     {
       "id": "solutions-digital",
-      "description": "A person using the Chedraui app on their smartphone",
+      "description": "A person using the Casa Ley app on their smartphone",
       "imageUrl": "https://images.unsplash.com/photo-1470434767159-ac7bf1b43351?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwaG9uZXxlbnwwfHx8fDE3NjIzNzE3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person phone"
     },

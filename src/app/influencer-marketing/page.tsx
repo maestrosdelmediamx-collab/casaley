@@ -105,10 +105,10 @@ export default function InfluencerMarketingPage() {
                     Conecta. Colabora. Convierte.
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                    En Chedraui Media, te conectamos con una red curada de influencers y creadores de contenido en México, especializados en food, lifestyle, hogar y familia.
+                    En Casa Ley Media, te conectamos con una red curada de influencers y creadores de contenido en México, especializados en food, lifestyle, hogar y familia.
                 </p>
                 <p className="text-muted-foreground">
-                    Diseñamos estrategias de colaboración que se alinean con los objetivos de tu marca, desde publicaciones orgánicas hasta campañas integrales, asegurando que cada mensaje sea auténtico y genere un impacto real en las decisiones de compra de los clientes de Chedraui.
+                    Diseñamos estrategias de colaboración que se alinean con los objetivos de tu marca, desde publicaciones orgánicas hasta campañas integrales, asegurando que cada mensaje sea auténtico y genere un impacto real en las decisiones de compra de los clientes de Casa Ley.
                 </p>
                 <Button asChild size="lg" className="mt-4">
                     <Link href="#contact">Inicia tu Campaña</Link>
@@ -180,5 +180,3 @@ export default function InfluencerMarketingPage() {
     </>
   );
 }
-
-    
