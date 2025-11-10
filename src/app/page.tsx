@@ -28,6 +28,12 @@ import {
   Truck,
   Smartphone,
 } from "lucide-react";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -60,7 +66,7 @@ export default function Home() {
       label: "Clientes Anuales",
     },
     {
-      icon: <TabletSmartphone className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-1-10" />,
+      icon: <TabletSmartphone className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
       value: "+10M",
       label: "Usuarios Digitales",
     },
@@ -451,15 +457,27 @@ export default function Home() {
                     <div>
                         <h4 className="font-bold text-primary">La Solución Omnicanal</h4>
                         <p className="text-muted-foreground">Se diseñó una campaña de 3 meses con una inversión de $150,000 MXN, combinando formatos digitales y en tienda para alcanzar a los padres de familia, principales tomadores de decisión.</p>
-                        <div className="mt-4 space-y-2 text-sm">
-                            <h5 className="font-semibold">Formatos Utilizados:</h5>
-                            <ul className="list-disc list-inside text-muted-foreground space-y-1">
-                                <li>DOOH en autobuses y tiendas Casa Ley.</li>
+                        
+                        <Accordion type="multiple" className="w-full mt-4">
+                          <AccordionItem value="item-1">
+                            <AccordionTrigger className="font-semibold">Formatos Digitales (Online)</AccordionTrigger>
+                            <AccordionContent>
+                              <ul className="list-disc list-inside text-muted-foreground space-y-1 pl-2">
                                 <li>Display Ads (banners) en casaley.com.mx.</li>
                                 <li>Email marketing a segmentos de ‘Mi Casa Ley’.</li>
+                              </ul>
+                            </AccordionContent>
+                          </AccordionItem>
+                          <AccordionItem value="item-2">
+                            <AccordionTrigger className="font-semibold">Formatos en Tienda y Exterior (Offline)</AccordionTrigger>
+                            <AccordionContent>
+                              <ul className="list-disc list-inside text-muted-foreground space-y-1 pl-2">
+                                <li>DOOH en autobuses y tiendas Casa Ley.</li>
                                 <li>Activaciones y sampling en tiendas clave.</li>
-                            </ul>
-                        </div>
+                              </ul>
+                            </AccordionContent>
+                          </AccordionItem>
+                        </Accordion>
                     </div>
                 </div>
 
@@ -489,4 +507,5 @@ export default function Home() {
     
 
     
+
 
