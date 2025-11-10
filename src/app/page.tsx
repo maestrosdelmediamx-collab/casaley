@@ -350,8 +350,8 @@ export default function Home() {
         </div>
       </section>
 
-       <section id="dooh-partner" className="bg-background">
-        <div className="container text-center">
+       <section id="dooh-partner" className="bg-background relative overflow-hidden">
+        <div className="container text-center relative z-10">
             <div className="max-w-3xl mx-auto">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                   Impacta con nuestros socios estratégicos en miles de puntos de contacto
@@ -361,6 +361,10 @@ export default function Home() {
                 </p>
             </div>
           </div>
+           <MonitorPlay className="absolute top-1/4 left-1/4 w-16 h-16 text-primary/10 animate-float-1" />
+           <Bus className="absolute top-1/2 right-1/4 w-20 h-20 text-primary/10 animate-float-2" />
+           <Laptop className="absolute bottom-1/4 left-1/3 w-12 h-12 text-primary/10 animate-float-3" />
+           <Smartphone className="absolute bottom-1/2 right-1/3 w-16 h-16 text-primary/10 animate-float-1" />
       </section>
 
       <section id="audience" className="bg-card">
@@ -495,6 +499,7 @@ export default function Home() {
     
 
     
+
 
 
 
