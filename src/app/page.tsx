@@ -19,6 +19,10 @@ import {
   Route,
   TrendingUp,
   ClipboardCheck,
+  Calendar,
+  Map,
+  Building,
+  Heart,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -122,26 +126,26 @@ export default function Home() {
     },
   ];
 
-  const articles = [
+  const funFacts = [
     {
-      id: "article-1",
-      title: "De la inspiración a la compra: El poder de la data de 'Mi Casa Ley'",
-      description: "Descubre cómo los datos transforman el viaje del consumidor.",
+      icon: <Calendar className="h-10 w-10 text-secondary" />,
+      title: "Fundada en 1954",
+      description: "Una historia de más de 70 años que comenzó en Culiacán, Sinaloa, creciendo junto a las familias del norte del país.",
     },
     {
-      id: "article-2",
-      title: "Maximizando el 'Hot Sale': Estrategias omnicanal en Casa Ley",
-      description: "Prepara tus campañas para el evento de e-commerce más grande.",
+      icon: <Map className="h-10 w-10 text-secondary" />,
+      title: "Presencia en +70 Ciudades",
+      description: "Operamos en 10 estados de la república, llevando nuestra oferta de valor a millones de clientes en el noroeste y centro de México.",
     },
     {
-      id: "article-3",
-      title: "Nuevos formatos de publicidad In-Store en Casa Ley Selecto",
-      description: "Conoce las innovadoras formas de conectar con el cliente premium.",
+      icon: <Building className="h-10 w-10 text-secondary" />,
+      title: "Multiples Formatos",
+      description: "Nos adaptamos a las necesidades de cada comunidad con nuestros formatos: Casa Ley, Super Ley y Ley Mayoreo.",
     },
     {
-      id: "article-4",
-      title: "El crecimiento del E-commerce en Supercito: Oportunidades para marcas",
-      description: "Capitaliza la conveniencia y cercanía de nuestros formatos de proximidad.",
+      icon: <Heart className="h-10 w-10 text-secondary" />,
+      title: "La Mejor Experiencia",
+      description: "Nuestra misión es ofrecer la mejor experiencia de compra, basada en un profundo conocimiento de nuestros clientes.",
     },
   ];
 
@@ -374,42 +378,28 @@ export default function Home() {
           </div>
       </section>
 
-      <section id="insights" className="bg-background">
+      <section id="fun-facts" className="bg-background">
         <div className="container">
           <div className="text-center">
             <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-              Casos de estudio
+              ¿Sabías que...?
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Análisis y novedades del sector para maximizar tus estrategias de Retail Media.
+              Conoce más sobre la historia y el impacto de Casa Ley en México.
             </p>
           </div>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {articles.map((article) => {
-              const image = PlaceHolderImages.find(p => p.id === article.id);
-              return (
-              <Card key={article.id} className="flex flex-col text-left">
-                <CardHeader className="p-0">
-                   <div className="relative aspect-[4/3] rounded-t-lg overflow-hidden">
-                    <Image
-                      src={image?.imageUrl!}
-                      alt={article.title}
-                      fill
-                      className="object-cover"
-                      data-ai-hint={image?.imageHint}
-                    />
-                  </div>
+            {funFacts.map((fact) => (
+              <Card key={fact.title} className="text-center">
+                <CardHeader>
+                  <div className="flex justify-center mb-4">{fact.icon}</div>
+                  <CardTitle>{fact.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="flex-grow p-4">
-                  <h3 className="font-semibold leading-snug">{article.title}</h3>
+                <CardContent>
+                  <p className="text-muted-foreground">{fact.description}</p>
                 </CardContent>
-                <CardFooter className="p-4 pt-0">
-                  <Button variant="link" className="p-0 h-auto">
-                    Leer más <ChevronRight className="ml-1 h-4 w-4" />
-                  </Button>
-                </CardFooter>
               </Card>
-            )})}
+            ))}
           </div>
         </div>
       </section>
