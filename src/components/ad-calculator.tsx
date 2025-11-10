@@ -13,39 +13,28 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Eye, Smartphone, Store, Mail, Forward, MapPin, Search, Bell, FileText, ShoppingBasket, MonitorPlay, ArrowRightLeft, Users } from "lucide-react";
+import { Eye, Smartphone, Store, Mail, Forward, MapPin, Search, Bell, FileText, ShoppingBasket, MonitorPlay, ArrowRightLeft, Users, Laptop } from "lucide-react";
 
 const adSpaces = [
   {
-    type: "Tienda Física",
+    type: "Tienda Física (Offline)",
     icon: <Store className="w-5 h-5 mr-2 text-primary" />,
     options: [
-      { id: "cabeceras", name: "Cabeceras de pasillo", impactFactor: 1.5, icon: <ShoppingBasket className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "stoppers", name: "Stoppers en anaquel", impactFactor: 0.8, icon: <ArrowRightLeft className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "floor", name: "Gráficos de piso", impactFactor: 1.2, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "pantallas", name: "Pantallas en línea de cajas", impactFactor: 2.0, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "cabeceras", name: "Cabeceras y aretes", impactFactor: 1.5, icon: <ShoppingBasket className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "stoppers", name: "Stoppers y cenefas", impactFactor: 0.8, icon: <ArrowRightLeft className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "pantallas_tienda", name: "Pantallas en tienda", impactFactor: 2.0, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "sampling", name: "Sampling y activaciones", impactFactor: 2.5, icon: <Users className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   },
   {
-    type: "Sitio Web y App",
+    type: "Digital (Online)",
     icon: <Smartphone className="w-5 h-5 mr-2 text-primary" />,
     options: [
-      { id: "home_banner", name: "Banner en Home", impactFactor: 2.5, icon: <FileText className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "search_results", name: "Resultados de búsqueda", impactFactor: 2.2, icon: <Search className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "home_banner", name: "Banners y Pop-ups", impactFactor: 2.5, icon: <Laptop className="w-8 h-8 mx-auto text-muted-foreground" /> },
       { id: "email", name: "Email Marketing", impactFactor: 1.8, icon: <Mail className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "push", name: "Notificaciones Push", impactFactor: 1.6, icon: <Bell className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "branded_content", name: "Contenido Patrocinado", impactFactor: 2.1, icon: <FileText className="w-8 h-8 mx-auto text-muted-foreground" /> },
+      { id: "programmatic_display", name: "Display Programático", impactFactor: 2.1, icon: <FileText className="w-8 h-8 mx-auto text-muted-foreground" /> },
     ],
   },
-  {
-    type: "Publicidad Exterior (DOOH)",
-    icon: <MonitorPlay className="w-5 h-5 mr-2 text-primary" />,
-    options: [
-      { id: "dooh_casaley", name: "Pantallas en Tiendas", impactFactor: 1.9, icon: <MonitorPlay className="w-8 h-8 mx-auto text-muted-foreground" /> },
-      { id: "dooh_external", name: "Pantallas en Vía Pública", impactFactor: 2.8, icon: <MapPin className="w-8 h-8 mx-auto text-muted-foreground" /> },
-    ],
-  }
 ];
 
 export function AdCalculator() {
