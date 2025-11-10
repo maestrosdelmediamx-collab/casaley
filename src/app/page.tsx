@@ -326,36 +326,6 @@ export default function Home() {
             </p>
           </div>
           
-          {/* Digital Solutions Section */}
-          <div className="grid items-center gap-12 md:grid-cols-2">
-            <div className="relative aspect-video rounded-xl overflow-hidden md:order-last">
-              <Image
-                src={digitalSolutionsImage?.imageUrl!}
-                alt="Publicidad digital en Casa Ley"
-                fill
-                className="object-cover"
-                data-ai-hint={digitalSolutionsImage?.imageHint}
-              />
-            </div>
-            <div className="space-y-6 text-left md:order-first">
-              <h3 className="text-2xl font-bold text-primary">Soluciones Digitales (Online)</h3>
-              <p className="text-muted-foreground">
-                Llega a millones de usuarios en nuestro e-commerce, app móvil y a través de campañas de email y display programático. Impacta al consumidor durante su fase de descubrimiento y consideración.
-              </p>
-               <ul className="space-y-4">
-                {digitalSolutions.map((solution, index) => (
-                  <li key={index} className="flex items-start gap-4">
-                    {solution.icon}
-                    <div>
-                      <h4 className="font-semibold">{solution.title}</h4>
-                      <p className="text-sm text-muted-foreground">{solution.description}</p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
           {/* In-Store Solutions Section */}
           <div className="grid items-center gap-12 md:grid-cols-2">
             <div className="relative aspect-video rounded-xl overflow-hidden">
@@ -546,6 +516,7 @@ export default function Home() {
     
 
     
+
 
 
 
