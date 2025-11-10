@@ -23,6 +23,10 @@ import {
   Map,
   Building,
   Heart,
+  Briefcase,
+  HandHelping,
+  Truck,
+  Smartphone,
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -128,24 +132,44 @@ export default function Home() {
 
   const funFacts = [
     {
-      icon: <Calendar className="h-10 w-10 text-secondary" />,
+      icon: <Calendar className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
       title: "Fundada en 1954",
-      description: "Una historia de más de 70 años que comenzó en Culiacán, Sinaloa, creciendo junto a las familias del norte del país.",
+      description: "Una historia de más de 70 años que comenzó en Culiacán, Sinaloa.",
     },
     {
-      icon: <Map className="h-10 w-10 text-secondary" />,
+      icon: <Map className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
       title: "Presencia en +70 Ciudades",
-      description: "Operamos en 10 estados de la república, llevando nuestra oferta de valor a millones de clientes en el noroeste y centro de México.",
+      description: "Operamos en 10 estados, llevando nuestra oferta a millones de clientes.",
     },
     {
-      icon: <Building className="h-10 w-10 text-secondary" />,
-      title: "Multiples Formatos",
-      description: "Nos adaptamos a las necesidades de cada comunidad con nuestros formatos: Casa Ley, Super Ley y Ley Mayoreo.",
+      icon: <Building className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      title: "Múltiples Formatos",
+      description: "Nos adaptamos con formatos como Casa Ley, Super Ley y Ley Mayoreo.",
     },
     {
-      icon: <Heart className="h-10 w-10 text-secondary" />,
+      icon: <Heart className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
       title: "La Mejor Experiencia",
-      description: "Nuestra misión es ofrecer la mejor experiencia de compra, basada en un profundo conocimiento de nuestros clientes.",
+      description: "Nuestra misión es ofrecer la mejor experiencia de compra a nuestros clientes.",
+    },
+     {
+      icon: <Briefcase className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      title: "+30,000 Colaboradores",
+      description: "Somos una de las principales fuentes de empleo en el noroeste de México.",
+    },
+    {
+      icon: <HandHelping className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      title: "Fundación Casa Ley",
+      description: "Comprometidos con el bienestar social a través de programas de apoyo comunitario.",
+    },
+    {
+      icon: <Truck className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      title: "Proveedores Locales",
+      description: "Impulsamos las economías regionales apoyando a miles de productores locales.",
+    },
+    {
+      icon: <Smartphone className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      title: "App Mi Casa Ley",
+      description: "Digitalizamos la experiencia de lealtad con ofertas y beneficios exclusivos.",
     },
   ];
 
@@ -390,13 +414,13 @@ export default function Home() {
           </div>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {funFacts.map((fact) => (
-              <Card key={fact.title} className="text-center">
+              <Card key={fact.title} className="text-center group hover:bg-muted/50 transition-colors">
                 <CardHeader>
                   <div className="flex justify-center mb-4">{fact.icon}</div>
                   <CardTitle>{fact.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-muted-foreground">{fact.description}</p>
+                  <p className="text-sm text-muted-foreground">{fact.description}</p>
                 </CardContent>
               </Card>
             ))}
