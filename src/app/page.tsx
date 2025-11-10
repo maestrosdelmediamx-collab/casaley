@@ -351,21 +351,12 @@ export default function Home() {
       </section>
 
        <section id="dooh-partner" className="bg-background">
-        <div className="container grid md:grid-cols-2 gap-12 items-center">
-            <div className="relative aspect-video rounded-xl overflow-hidden">
-              <Image
-                src={partnerDoohImage?.imageUrl!}
-                alt="Alianza con Urban MP"
-                fill
-                className="object-cover"
-                data-ai-hint={partnerDoohImage?.imageHint}
-              />
-            </div>
-            <div className="space-y-6 text-left">
+        <div className="container text-center">
+            <div className="max-w-3xl mx-auto">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
                   Impacta con nuestros socios estratégicos en miles de puntos de contacto
                 </h2>
-                <p className="text-lg text-muted-foreground">
+                <p className="mt-4 text-lg text-muted-foreground">
                   Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span>, asegurando que tu mensaje llegue a la audiencia correcta a lo largo de su día.
                 </p>
             </div>
@@ -504,6 +495,7 @@ export default function Home() {
     
 
     
+
 
 
 
