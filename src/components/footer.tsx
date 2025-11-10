@@ -18,8 +18,7 @@ export function Footer() {
               <ul className="space-y-2">
                 <li><Link href="/#solutions" className="text-sm text-muted-foreground hover:text-primary">Nuestras Soluciones</Link></li>
                 <li><Link href="/#audience" className="text-sm text-muted-foreground hover:text-primary">Audiencias</Link></li>
-                <li><Link href="/influencer-marketing" className="text-sm text-muted-foreground hover:text-primary">Influencer Marketing</Link></li>
-                <li><Link href="/#insights" className="text-sm text-muted-foreground hover:text-primary">Casos de Estudio</Link></li>
+                <li><Link href="/#fun-facts" className="text-sm text-muted-foreground hover:text-primary">¿Sabías que...?</Link></li>
               </ul>
             </div>
             <div>
