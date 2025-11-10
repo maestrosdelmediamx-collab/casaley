@@ -129,3 +129,18 @@ body {
 .animate-float-3 {
   animation: float-3 5s ease-in-out infinite;
 }
+
+@keyframes timeline-item-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.timeline-item-animation {
+  animation: timeline-item-fade-in 0.5s ease-out forwards;
+}

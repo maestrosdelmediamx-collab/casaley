@@ -17,7 +17,7 @@ export function Footer() {
               <h3 className="font-semibold mb-4">Plataforma</h3>
               <ul className="space-y-2">
                 <li><Link href="/#solutions" className="text-sm text-muted-foreground hover:text-primary">Nuestras Soluciones</Link></li>
-                <li><Link href="/#audience" className="text-sm text-muted-foreground hover:text-primary">Audiencias</Link></li>
+                <li><Link href="/#process" className="text-sm text-muted-foreground hover:text-primary">Proceso</Link></li>
                 <li><Link href="/#fun-facts" className="text-sm text-muted-foreground hover:text-primary">¿Sabías que...?</Link></li>
               </ul>
             </div>

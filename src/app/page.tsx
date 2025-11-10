@@ -11,9 +11,6 @@ import {
   Laptop,
   Mail,
   MousePointerClick,
-  Target,
-  Database,
-  LineChart,
   ChevronRight,
   Bus,
   Route,
@@ -32,6 +29,14 @@ import {
   Building2,
   Train,
   ParkingCircle,
+  Handshake,
+  FileText,
+  Lightbulb,
+  Rocket,
+  Flag,
+  Repeat,
+  BarChart,
+  Target,
 } from "lucide-react";
 import {
   Accordion,
@@ -39,6 +44,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { Timeline, TimelineItem } from "@/components/timeline";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -123,22 +129,47 @@ export default function Home() {
     }
   ];
 
-  const audienceFeatures = [
+  const timelineSteps = [
     {
-      icon: <Target className="h-8 w-8 text-secondary" />,
-      title: "Segmentación Avanzada",
-      description: "Crea audiencias basadas en comportamiento de compra real y first-party data.",
+      icon: "Handshake",
+      title: "1. Contacto y Descubrimiento",
+      description: "Iniciamos con una reunión para entender tus objetivos de negocio y KPIs. ¿Buscas awareness, consideración o conversión?",
     },
     {
-      icon: <Database className="h-8 w-8 text-secondary" />,
-      title: "Data de 'Mi Casa Ley'",
-      description: "Aprovecha los insights del programa de lealtad.",
+      icon: "Target",
+      title: "2. Definición de Audiencia",
+      description: "Utilizamos nuestra first-party data para identificar y segmentar a tu audiencia ideal basándonos en su comportamiento de compra.",
     },
     {
-      icon: <LineChart className="h-8 w-8 text-secondary" />,
-      title: "Medición Omnicanal",
-      description: "Mide el impacto real de tus campañas tanto en el mundo físico como digital.",
+      icon: "Lightbulb",
+      title: "3. Propuesta Estratégica",
+      description: "Te presentamos una estrategia omnicanal a la medida, seleccionando los formatos (en tienda, digital, exterior) de mayor impacto para tu público.",
     },
+    {
+      icon: "FileText",
+      title: "4. Plan de Medios y Contratación",
+      description: "Detallamos el alcance, la frecuencia, los costos y los entregables. Formalizamos la colaboración para dar inicio a la campaña.",
+    },
+    {
+      icon: "Rocket",
+      title: "5. Lanzamiento de Campaña",
+      description: "Nuestro equipo se encarga de la implementación y ejecución impecable en todos los puntos de contacto definidos.",
+    },
+    {
+      icon: "Repeat",
+      title: "6. Monitoreo y Optimización",
+      description: "Supervisamos el rendimiento de la campaña en tiempo real, realizando ajustes para maximizar los resultados y el retorno de inversión.",
+    },
+    {
+      icon: "BarChart3",
+      title: "7. Reporte de Resultados",
+      description: "Al finalizar, te entregamos un reporte detallado con el análisis del desempeño de la campaña, midiendo el impacto en ventas (ROAS).",
+    },
+    {
+      icon: "Flag",
+      title: "8. Siguientes Pasos",
+      description: "Analizamos los aprendizajes y planificamos futuras campañas para seguir construyendo el éxito de tu marca con Casa Ley Media.",
+    }
   ];
 
   const funFacts = [
@@ -248,8 +279,6 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
   const digitalSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-digital');
   const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-in-store');
-  const partnerDoohImage = PlaceHolderImages.find(p => p.id === 'partner-dooh');
-  const audienceImage = PlaceHolderImages.find(p => p.id === 'audience');
   const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
 
 
@@ -326,7 +355,6 @@ export default function Home() {
             </p>
           </div>
           
-          {/* In-Store Solutions Section */}
           <div className="grid items-center gap-12 md:grid-cols-2">
             <div className="relative aspect-video rounded-xl overflow-hidden">
               <Image
@@ -384,37 +412,22 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="audience" className="bg-card">
-        <div className="container grid md:grid-cols-2 gap-12 items-center">
-            <div className="relative aspect-video rounded-xl overflow-hidden order-last">
-              <Image
-                src={audienceImage?.imageUrl!}
-                alt="Audiencias y data"
-                fill
-                className="object-cover"
-                data-ai-hint={audienceImage?.imageHint}
-              />
-            </div>
-            <div className="space-y-6 text-left">
-                <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Audiencias e Inteligencia
-              </h2>
-              <p className="text-lg text-muted-foreground">
-                Utilizamos el poder de nuestra first-party data del programa de lealtad 'Mi Casa Ley' para que conectes con el cliente ideal.
-              </p>
-              <div className="space-y-4">
-                {audienceFeatures.map((feature, index) => (
-                   <div key={index} className="flex gap-4">
-                    {feature.icon}
-                     <div>
-                       <h4 className="font-semibold">{feature.title}</h4>
-                       <p className="text-sm text-muted-foreground">{feature.description}</p>
-                     </div>
-                   </div>
-                ))}
-              </div>
-            </div>
+      <section id="process" className="bg-card">
+        <div className="container">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Nuestro Proceso de Colaboración
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              De la estrategia a los resultados, te acompañamos en cada paso del camino.
+            </p>
           </div>
+          <Timeline>
+            {timelineSteps.map((step, index) => (
+              <TimelineItem key={index} iconName={step.icon} title={step.title} description={step.description} />
+            ))}
+          </Timeline>
+        </div>
       </section>
 
       <section id="fun-facts" className="bg-background">
@@ -511,16 +524,3 @@ export default function Home() {
     </>
   );
 }
-    
-    
-    
-
-    
-
-
-
-
-
-
-
-
