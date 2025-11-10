@@ -363,13 +363,10 @@ export default function Home() {
             </div>
             <div className="space-y-6 text-left">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                  Alianza estratégica con Urban MP
+                  Impacta con nuestros socios estratégicos en miles de puntos de contacto
                 </h2>
                 <p className="text-lg text-muted-foreground">
-                  Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span>.
-                </p>
-                <p className="text-muted-foreground">
-                  Esta sinergia nos permite ofrecer una red robusta y de gran impacto en publicidad exterior digital (DOOH), asegurando que tu mensaje llegue a la audiencia correcta en múltiples puntos de contacto a lo largo de su día.
+                  Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span>, asegurando que tu mensaje llegue a la audiencia correcta a lo largo de su día.
                 </p>
             </div>
           </div>
@@ -507,6 +504,7 @@ export default function Home() {
     
 
     
+
 
 
 
