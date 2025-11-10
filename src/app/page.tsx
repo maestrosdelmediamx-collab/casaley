@@ -27,6 +27,11 @@ import {
   HandHelping,
   Truck,
   Smartphone,
+  Landmark,
+  Plane,
+  Building2,
+  Train,
+  ParkingCircle,
 } from "lucide-react";
 import {
   Accordion,
@@ -206,6 +211,39 @@ export default function Home() {
       label: "de la audiencia alcanzada eran familias",
     },
   ];
+
+  const extendedReachSolutions = [
+    {
+      icon: <Landmark className="h-10 w-10 text-secondary" />,
+      title: "Espectaculares en Avenidas",
+      description: "Máxima visibilidad en las arterias más importantes de la ciudad."
+    },
+    {
+      icon: <Plane className="h-10 w-10 text-secondary" />,
+      title: "Pantallas en Aeropuertos",
+      description: "Impacta a una audiencia cautiva y de alto valor en salas de espera y pasillos."
+    },
+    {
+      icon: <Bus className="h-10 w-10 text-secondary" />,
+      title: "Publicidad en Autobuses",
+      description: "Tu marca en movimiento, recorriendo las principales rutas urbanas."
+    },
+    {
+      icon: <Building2 className="h-10 w-10 text-secondary" />,
+      title: "DOOH en Centros Comerciales",
+      description: "Llega a los consumidores en un entorno de compra y ocio."
+    },
+    {
+      icon: <Train className="h-10 w-10 text-secondary" />,
+      title: "Mobiliario Urbano",
+      description: "Presencia constante en paradas de autobús, estaciones y puntos clave."
+    },
+    {
+      icon: <ParkingCircle className="h-10 w-10 text-secondary" />,
+      title: "Pantallas en Estacionamientos",
+      description: "Captura la atención del cliente justo antes o después de su visita a la tienda."
+    }
+  ];
   
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
   const digitalSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-digital');
@@ -350,21 +388,30 @@ export default function Home() {
         </div>
       </section>
 
-       <section id="dooh-partner" className="bg-background relative overflow-hidden">
-        <div className="container text-center relative z-10">
-            <div className="max-w-3xl mx-auto">
-                <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                  Impacta con nuestros socios estratégicos en miles de puntos de contacto
-                </h2>
-                <p className="mt-4 text-lg text-muted-foreground">
-                  Potenciamos nuestro alcance con espectaculares en <span className="font-bold text-primary">estacionamientos, aeropuertos y autobuses</span>, asegurando que tu mensaje llegue a la audiencia correcta a lo largo de su día.
-                </p>
-            </div>
+       <section id="extended-reach" className="bg-background">
+        <div className="container">
+          <div className="text-center">
+            <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Alcance Extendido: Publicidad Exterior (DOOH)
+            </h2>
+            <p className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
+              A través de nuestros socios estratégicos, llevamos tu marca más allá de la tienda a miles de puntos de contacto de alto impacto en el día a día de la ciudad.
+            </p>
           </div>
-           <MonitorPlay className="absolute top-1/4 left-1/4 w-16 h-16 text-primary/10 animate-float-1" />
-           <Bus className="absolute top-1/2 right-1/4 w-20 h-20 text-primary/10 animate-float-2" />
-           <Laptop className="absolute bottom-1/4 left-1/3 w-12 h-12 text-primary/10 animate-float-3" />
-           <Smartphone className="absolute bottom-1/2 right-1/3 w-16 h-16 text-primary/10 animate-float-1" />
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+            {extendedReachSolutions.map((solution) => (
+              <Card key={solution.title} className="text-center">
+                <CardHeader>
+                  <div className="flex justify-center mb-4">{solution.icon}</div>
+                  <CardTitle className="text-lg">{solution.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-sm text-muted-foreground">{solution.description}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
       </section>
 
       <section id="audience" className="bg-card">
@@ -499,6 +546,7 @@ export default function Home() {
     
 
     
+
 
 
 
