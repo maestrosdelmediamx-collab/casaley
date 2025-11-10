@@ -61,32 +61,33 @@ export function TimelineItem({ iconName, title, description, index = 0 }: Timeli
   }, []);
   
   const Icon = LucideIcons[iconName] as LucideIcon;
-  const isEven = index % 2 === 0;
+  const isMdEven = index % 2 === 0;
 
+  const contentOrderClass = isMdEven ? "md:order-3" : "md:order-1";
+  const textAlignClass = isMdEven ? "md:text-left" : "md:text-right";
+  
   return (
-    <li 
+    <li
       ref={ref}
-      className={cn(
-        "opacity-0",
-        isVisible && "timeline-item-animation"
-      )}
+      className={cn("opacity-0", isVisible && "timeline-item-animation")}
     >
-      <div className={cn(
-        "flex items-center w-full",
-        "md:grid md:grid-cols-[1fr_auto_1fr] md:gap-12"
-      )}>
-        <div className={cn("hidden md:block", isEven ? "order-3 text-left" : "order-1 text-right")}>
+      <div className="flex items-center md:grid md:grid-cols-[1fr_auto_1fr] md:gap-x-12">
+        {/* Desktop Content */}
+        <div className={cn("hidden md:block", contentOrderClass, textAlignClass)}>
           <div className="p-4 rounded-lg border bg-card">
             <h4 className="text-xl font-semibold">{title}</h4>
             <p className="mt-1 text-muted-foreground">{description}</p>
           </div>
         </div>
+        
+        {/* Icon */}
         <div className="order-2 z-10 flex h-16 w-16 md:h-20 md:w-20 items-center justify-center rounded-full bg-primary text-primary-foreground shrink-0">
           {Icon ? <Icon className="h-8 w-8 md:h-10 md:w-10" /> : null}
         </div>
-        <div className="order-1 w-full bg-border h-0.5 md:hidden"></div>
-         <div className={cn("w-full md:hidden pl-4")}>
-           <div className="p-4 rounded-lg border bg-card">
+        
+        {/* Mobile Content */}
+        <div className="order-3 w-full pl-4 md:hidden">
+          <div className="p-4 rounded-lg border bg-card">
             <h4 className="text-xl font-semibold">{title}</h4>
             <p className="mt-1 text-muted-foreground">{description}</p>
           </div>

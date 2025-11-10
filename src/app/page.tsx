@@ -111,62 +111,44 @@ export default function Home() {
     }
   ];
 
-  const digitalSolutions = [
-    {
-      icon: <Laptop className="h-6 w-6 text-secondary" />,
-      title: "Banners y Pop-ups",
-      description: "Posiciona tu marca en casaley.com.mx y la App con anuncios destacados en home, categorías y resultados de búsqueda.",
-    },
-    {
-      icon: <Mail className="h-6 w-6 text-secondary" />,
-      title: "Email Marketing Directo",
-      description: "Comunica tus promociones a la base de datos segmentada del programa de lealtad Mi Casa Ley.",
-    },
-    {
-      icon: <MousePointerClick className="h-6 w-6 text-secondary" />,
-      title: "Display Programático (Off-site)",
-      description: "Alcanza a nuestras audiencias de compradores en el ecosistema digital extendido, más allá de nuestros sitios."
-    }
-  ];
-
   const timelineSteps = [
     {
-      icon: "Handshake",
+      iconName: "Handshake" as const,
       title: "1. Contacto y Descubrimiento",
       description: "Iniciamos con una reunión para entender tus objetivos de negocio y KPIs. ¿Buscas awareness, consideración o conversión?",
     },
     {
-      icon: "Target",
+      iconName: "Target" as const,
       title: "2. Definición de Audiencia",
       description: "Utilizamos nuestra first-party data para identificar y segmentar a tu audiencia ideal basándonos en su comportamiento de compra.",
     },
     {
-      icon: "Lightbulb",
+      iconName: "Lightbulb" as const,
       title: "3. Propuesta Estratégica",
       description: "Te presentamos una estrategia omnicanal a la medida, seleccionando los formatos (en tienda, digital, exterior) de mayor impacto para tu público.",
     },
     {
-      icon: "FileText",
+      iconName: "FileText" as const,
       title: "4. Plan de Medios y Contratación",
       description: "Detallamos el alcance, la frecuencia, los costos y los entregables. Formalizamos la colaboración para dar inicio a la campaña.",
     },
     {
-      icon: "Rocket",
+      iconName: "Rocket" as const,
       title: "5. Lanzamiento de Campaña",
       description: "Nuestro equipo se encarga de la implementación y ejecución impecable en todos los puntos de contacto definidos.",
     },
     {
-      icon: "Repeat",
+      iconName: "Repeat" as const,
       title: "6. Monitoreo y Optimización",
       description: "Supervisamos el rendimiento de la campaña en tiempo real, realizando ajustes para maximizar los resultados y el retorno de inversión.",
     },
     {
-      icon: "BarChart3",
+      iconName: "BarChart3" as const,
       title: "7. Reporte de Resultados",
       description: "Al finalizar, te entregamos un reporte detallado con el análisis del desempeño de la campaña, midiendo el impacto en ventas (ROAS).",
     },
     {
-      icon: "Flag",
+      iconName: "Flag" as const,
       title: "8. Siguientes Pasos",
       description: "Analizamos los aprendizajes y planificamos futuras campañas para seguir construyendo el éxito de tu marca con Casa Ley Media.",
     }
@@ -284,14 +266,16 @@ export default function Home() {
   return (
     <>
       <section className="relative bg-card overflow-hidden">
-        <Image
-          src={heroImage?.imageUrl!}
-          alt="Supermercado"
-          fill
-          className="object-cover opacity-20"
-          priority
-          data-ai-hint={heroImage?.imageHint}
-        />
+        {heroImage && (
+          <Image
+            src={heroImage.imageUrl}
+            alt="Supermercado"
+            fill
+            className="object-cover opacity-20"
+            priority
+            data-ai-hint={heroImage.imageHint}
+          />
+        )}
          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
         <div className="relative container grid md:grid-cols-2 items-center min-h-[70vh]">
           <div className="space-y-6 text-left">
@@ -356,13 +340,15 @@ export default function Home() {
           
           <div className="grid items-center gap-12 md:grid-cols-2">
             <div className="relative aspect-video rounded-xl overflow-hidden">
-              <Image
-                src={inStoreSolutionsImage?.imageUrl!}
-                alt="Publicidad en tienda Casa Ley"
-                fill
-                className="object-cover"
-                data-ai-hint={inStoreSolutionsImage?.imageHint}
-              />
+              {inStoreSolutionsImage && (
+                <Image
+                  src={inStoreSolutionsImage.imageUrl}
+                  alt="Publicidad en tienda Casa Ley"
+                  fill
+                  className="object-cover"
+                  data-ai-hint={inStoreSolutionsImage.imageHint}
+                />
+              )}
             </div>
             <div className="space-y-6 text-left">
               <h3 className="text-2xl font-bold text-primary">Soluciones en Tienda (Offline)</h3>
@@ -425,7 +411,7 @@ export default function Home() {
             {timelineSteps.map((step, index) => (
               <TimelineItem 
                 key={index} 
-                iconName={step.icon as any} 
+                iconName={step.iconName} 
                 title={step.title} 
                 description={step.description}
                 index={index}
@@ -464,13 +450,15 @@ export default function Home() {
       <section id="success-story" className="bg-card">
         <div className="container grid md:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-video rounded-xl overflow-hidden">
-              <Image
-                src={successStoryImage?.imageUrl!}
-                alt="Caso de éxito de universidad"
-                fill
-                className="object-cover"
-                data-ai-hint={successStoryImage?.imageHint}
-              />
+              {successStoryImage && (
+                <Image
+                  src={successStoryImage.imageUrl}
+                  alt="Caso de éxito de universidad"
+                  fill
+                  className="object-cover"
+                  data-ai-hint={successStoryImage.imageHint}
+                />
+              )}
             </div>
             <div className="space-y-6">
                 <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
