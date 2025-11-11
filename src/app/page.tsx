@@ -259,7 +259,7 @@ export default function Home() {
   ];
   
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
-  const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'solutions-in-store');
+  const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'soluciones-reemplazo');
   const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
 
 
@@ -517,3 +517,5 @@ export default function Home() {
     </>
   );
 }
+
+    
