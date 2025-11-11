@@ -2,43 +2,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Trophy,
-  Store,
-  Users,
-  TabletSmartphone,
-  ShoppingBasket,
-  MonitorPlay,
-  Laptop,
-  Mail,
-  MousePointerClick,
-  ChevronRight,
-  Bus,
-  Route,
-  TrendingUp,
-  ClipboardCheck,
-  Calendar,
-  Map,
-  Building,
-  Heart,
-  Briefcase,
-  HandHelping,
-  Truck,
-  Smartphone,
-  Landmark,
-  Plane,
-  Building2,
-  Train,
-  ParkingCircle,
-  Handshake,
-  FileText,
-  Lightbulb,
-  Rocket,
-  Flag,
-  Repeat,
-  BarChart3,
-  Target,
-} from "lucide-react";
-import {
   Accordion,
   AccordionContent,
   AccordionItem,
@@ -58,36 +21,44 @@ import {
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { AdCalculator } from "@/components/ad-calculator";
 import { AdCarousel } from "@/components/ad-carousel";
+import type { LucideIcon } from 'lucide-react';
+import * as LucideIcons from 'lucide-react';
+
+const Icon = ({ name, ...props }: { name: keyof typeof LucideIcons } & React.ComponentProps<LucideIcon>) => {
+  const LucideIcon = LucideIcons[name];
+  return <LucideIcon {...props} />;
+};
+
 
 export default function Home() {
   const stats = [
     {
-      icon: <Trophy className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
+      iconName: "Trophy" as const,
       value: "Top 3",
       label: "Retailer en México",
     },
     {
-      icon: <Store className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
+      iconName: "Store" as const,
       value: "+400",
       label: "Puntos de Venta",
     },
     {
-      icon: <Users className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
+      iconName: "Users" as const,
       value: "+600M",
       label: "Clientes Anuales",
     },
     {
-      icon: <TabletSmartphone className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
+      iconName: "TabletSmartphone" as const,
       value: "+10M",
       label: "Usuarios Digitales",
     },
     {
-      icon: <Route className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
+      iconName: "Route" as const,
       value: "+2,000",
       label: "Rutas Urbanas",
     },
     {
-      icon: <Users className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />,
+      iconName: "Users" as const,
       value: "+1.5M",
       label: "Pasajeros Diarios",
     },
@@ -95,17 +66,17 @@ export default function Home() {
 
   const inStoreSolutions = [
     {
-      icon: <ShoppingBasket className="h-6 w-6 text-secondary" />,
+      iconName: "ShoppingBasket" as const,
       title: "Publicidad en Pasillos",
       description: "Impacta a los clientes en el momento de decisión de compra con cabeceras, stoppers y más.",
     },
     {
-      icon: <MonitorPlay className="h-6 w-6 text-secondary" />,
+      iconName: "MonitorPlay" as const,
       title: "Pantallas Digitales (DOOH)",
       description: "Contenido dinámico en zonas de alto tráfico como accesos, pasillos principales y línea de cajas.",
     },
     {
-      icon: <Users className="h-6 w-6 text-secondary" />,
+      iconName: "Users" as const,
       title: "Activaciones y Experiencias",
       description: "Crea experiencias de marca memorables con sampling, demostraciones y eventos especiales."
     }
@@ -156,70 +127,70 @@ export default function Home() {
 
   const funFacts = [
     {
-      icon: <Calendar className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Calendar" as const,
       title: "Fundada en 1954",
       description: "Una historia de más de 70 años que comenzó en Culiacán, Sinaloa.",
     },
     {
-      icon: <Map className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Map" as const,
       title: "Presencia en +70 Ciudades",
       description: "Operamos en 10 estados, llevando nuestra oferta a millones de clientes.",
     },
     {
-      icon: <Building className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Building" as const,
       title: "Múltiples Formatos",
       description: "Nos adaptamos con formatos como Casa Ley, Super Ley y Ley Mayoreo.",
     },
     {
-      icon: <Heart className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Heart" as const,
       title: "La Mejor Experiencia",
       description: "Nuestra misión es ofrecer la mejor experiencia de compra a nuestros clientes.",
     },
      {
-      icon: <Briefcase className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Briefcase" as const,
       title: "+30,000 Colaboradores",
       description: "Somos una de las principales fuentes de empleo en el noroeste de México.",
     },
     {
-      icon: <HandHelping className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "HandHelping" as const,
       title: "Fundación Casa Ley",
       description: "Comprometidos con el bienestar social a través de programas de apoyo comunitario.",
     },
     {
-      icon: <Truck className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Truck" as const,
       title: "Proveedores Locales",
       description: "Impulsamos las economías regionales apoyando a miles de productores locales.",
     },
     {
-      icon: <Smartphone className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />,
+      iconName: "Smartphone" as const,
       title: "App Mi Casa Ley",
       description: "Digitalizamos la experiencia de lealtad con ofertas y beneficios exclusivos.",
     },
   ];
 
   const adTypes = [
-    { icon: <ShoppingBasket className="w-8 h-8 text-white" />, name: 'Cabeceras' },
-    { icon: <MonitorPlay className="w-8 h-8 text-white" />, name: 'Pantallas' },
-    { icon: <Laptop className="w-8 h-8 text-white" />, name: 'Banners Web' },
-    { icon: <Mail className="w-8 h-8 text-white" />, name: 'Escaparate' },
-    { icon: <MonitorPlay className="w-8 h-8 text-white" />, name: 'Tele en punto de venta' },
-    { icon: <Users className="w-8 h-8 text-white" />, name: 'Activaciones' },
-    { icon: <Bus className="w-8 h-8 text-white" />, name: 'Anuncio en Buses' },
+    { iconName: 'ShoppingBasket' as const, name: 'Cabeceras' },
+    { iconName: 'MonitorPlay' as const, name: 'Pantallas' },
+    { iconName: 'Laptop' as const, name: 'Banners Web' },
+    { iconName: 'Mail' as const, name: 'Escaparate' },
+    { iconName: 'MonitorPlay' as const, name: 'Tele en punto de venta' },
+    { iconName: 'Users' as const, name: 'Activaciones' },
+    { iconName: 'Bus' as const, name: 'Anuncio en Buses' },
   ];
   
   const successStats = [
     {
-      icon: <TrendingUp className="h-8 w-8 text-secondary" />,
+      iconName: "TrendingUp" as const,
       value: "+25%",
       label: "Aumento en solicitudes de inscripción",
     },
     {
-      icon: <Users className="h-8 w-8 text-secondary" />,
+      iconName: "Users" as const,
       value: "+15M",
       label: "Impactos totales de campaña",
     },
     {
-      icon: <ClipboardCheck className="h-8 w-8 text-secondary" />,
+      iconName: "ClipboardCheck" as const,
       value: "80%",
       label: "de la audiencia alcanzada eran familias",
     },
@@ -227,32 +198,32 @@ export default function Home() {
 
   const extendedReachSolutions = [
     {
-      icon: <Landmark className="h-10 w-10 text-secondary" />,
+      iconName: "Landmark" as const,
       title: "Espectaculares en Avenidas",
       description: "Máxima visibilidad en las arterias más importantes de la ciudad."
     },
     {
-      icon: <Plane className="h-10 w-10 text-secondary" />,
+      iconName: "Plane" as const,
       title: "Pantallas en Aeropuertos",
       description: "Impacta a una audiencia cautiva y de alto valor en salas de espera y pasillos."
     },
     {
-      icon: <Bus className="h-10 w-10 text-secondary" />,
+      iconName: "Bus" as const,
       title: "Publicidad en Autobuses",
       description: "Tu marca en movimiento, recorriendo las principales rutas urbanas."
     },
     {
-      icon: <Building2 className="h-10 w-10 text-secondary" />,
+      iconName: "Building2" as const,
       title: "DOOH en Centros Comerciales",
       description: "Llega a los consumidores en un entorno de compra y ocio."
     },
     {
-      icon: <Train className="h-10 w-10 text-secondary" />,
+      iconName: "Train" as const,
       title: "Mobiliario Urbano",
       description: "Presencia constante en paradas de autobús, estaciones y puntos clave."
     },
     {
-      icon: <ParkingCircle className="h-10 w-10 text-secondary" />,
+      iconName: "ParkingCircle" as const,
       title: "Pantallas en Estacionamientos",
       description: "Captura la atención del cliente justo antes o después de su visita a la tienda."
     }
@@ -269,7 +240,7 @@ export default function Home() {
         {heroImage && (
           <Image
             src={heroImage.imageUrl}
-            alt="Supermercado"
+            alt={heroImage.description}
             fill
             className="object-cover opacity-20"
             priority
@@ -315,7 +286,9 @@ export default function Home() {
             {stats.map((stat, index) => (
               <Card key={index} className="text-center group">
                 <CardContent className="pt-6">
-                  <div className="flex justify-center">{stat.icon}</div>
+                  <div className="flex justify-center">
+                     <Icon name={stat.iconName} className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />
+                  </div>
                   <p className="mt-4 text-3xl font-bold text-foreground">
                     {stat.value}
                   </p>
@@ -343,7 +316,7 @@ export default function Home() {
               {inStoreSolutionsImage && (
                 <Image
                   src={inStoreSolutionsImage.imageUrl}
-                  alt="Publicidad en tienda Casa Ley"
+                  alt={inStoreSolutionsImage.description}
                   fill
                   className="object-cover"
                   data-ai-hint={inStoreSolutionsImage.imageHint}
@@ -358,7 +331,7 @@ export default function Home() {
               <ul className="space-y-4">
                 {inStoreSolutions.map((solution, index) => (
                   <li key={index} className="flex items-start gap-4">
-                    {solution.icon}
+                    <Icon name={solution.iconName} className="h-6 w-6 text-secondary" />
                     <div>
                       <h4 className="font-semibold">{solution.title}</h4>
                       <p className="text-sm text-muted-foreground">{solution.description}</p>
@@ -385,7 +358,9 @@ export default function Home() {
             {extendedReachSolutions.map((solution) => (
               <Card key={solution.title} className="text-center">
                 <CardHeader>
-                  <div className="flex justify-center mb-4">{solution.icon}</div>
+                  <div className="flex justify-center mb-4">
+                     <Icon name={solution.iconName} className="h-10 w-10 text-secondary" />
+                  </div>
                   <CardTitle className="text-lg">{solution.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -435,7 +410,9 @@ export default function Home() {
             {funFacts.map((fact) => (
               <Card key={fact.title} className="text-center group hover:bg-muted/50 transition-colors">
                 <CardHeader>
-                  <div className="flex justify-center mb-4">{fact.icon}</div>
+                  <div className="flex justify-center mb-4">
+                     <Icon name={fact.iconName} className="h-10 w-10 text-secondary group-hover:text-primary transition-colors" />
+                  </div>
                   <CardTitle>{fact.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -453,7 +430,7 @@ export default function Home() {
               {successStoryImage && (
                 <Image
                   src={successStoryImage.imageUrl}
-                  alt="Caso de éxito de universidad"
+                  alt={successStoryImage.description}
                   fill
                   className="object-cover"
                   data-ai-hint={successStoryImage.imageHint}
@@ -499,7 +476,9 @@ export default function Home() {
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
                   {successStats.map((stat, index) => (
                     <div key={index} className="bg-background p-4 rounded-lg">
-                      <div className="flex justify-center mb-2">{stat.icon}</div>
+                      <div className="flex justify-center mb-2">
+                        <Icon name={stat.iconName} className="h-8 w-8 text-secondary" />
+                      </div>
                       <p className="font-bold text-xl">{stat.value}</p>
                       <p className="text-sm text-muted-foreground">{stat.label}</p>
                     </div>
@@ -517,5 +496,3 @@ export default function Home() {
     </>
   );
 }
-
-    

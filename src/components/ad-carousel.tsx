@@ -2,6 +2,8 @@
 
 import * as React from "react"
 import Autoplay from "embla-carousel-autoplay"
+import * as LucideIcons from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 
 import {
   Carousel,
@@ -11,8 +13,14 @@ import {
 import { Card, CardContent } from "@/components/ui/card"
 
 type AdCarouselProps = {
-  adTypes: { icon: React.ReactNode; name: string }[];
+  adTypes: { iconName: keyof typeof LucideIcons; name: string }[];
 };
+
+const Icon = ({ name, ...props }: { name: keyof typeof LucideIcons } & React.ComponentProps<LucideIcon>) => {
+  const LucideIcon = LucideIcons[name];
+  return <LucideIcon {...props} />;
+};
+
 
 export function AdCarousel({ adTypes }: AdCarouselProps) {
   const plugin = React.useRef(
@@ -34,7 +42,7 @@ export function AdCarousel({ adTypes }: AdCarouselProps) {
             <div className="p-1">
               <Card className="bg-primary/80 border-white/20 backdrop-blur-sm">
                 <CardContent className="flex flex-col items-center justify-center p-4 gap-2">
-                  {type.icon}
+                  <Icon name={type.iconName} className="w-8 h-8 text-white" />
                   <span className="text-sm font-medium text-white">{type.name}</span>
                 </CardContent>
               </Card>

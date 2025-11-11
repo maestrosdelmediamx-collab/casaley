@@ -53,6 +53,7 @@ export function TimelineItem({ iconName, title, description, index }: TimelineIt
 
     return () => {
       if (ref.current) {
+        // eslint-disable-next-line react-hooks/exhaustive-deps
         observer.unobserve(ref.current);
       }
     };
@@ -64,29 +65,34 @@ export function TimelineItem({ iconName, title, description, index }: TimelineIt
   return (
     <div
       ref={ref}
+      style={{ animationDelay: `${index * 150}ms`, animationFillMode: 'both' }}
       className={cn(
-        "opacity-0 md:grid md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-x-12",
-        "relative flex items-center gap-x-4",
-        isVisible && "timeline-item-animation"
+        "transition-opacity duration-500",
+        isVisible ? "opacity-100" : "opacity-0"
       )}
     >
-      <div
-        className={cn(
-          "w-full p-4 rounded-lg border bg-card",
-          isEven ? "md:order-1 md:text-right" : "md:order-3 md:text-left"
-        )}
-      >
-        <h4 className="text-xl font-semibold">{title}</h4>
-        <p className="mt-1 text-muted-foreground">{description}</p>
-      </div>
+      <div className={cn(
+          "md:grid md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-x-12",
+          "relative flex items-center gap-x-4",
+        )}>
+        <div
+          className={cn(
+            "w-full p-4 rounded-lg border bg-card",
+            isEven ? "md:order-1 md:text-right" : "md:order-3 md:text-left"
+          )}
+        >
+          <h4 className="text-xl font-semibold">{title}</h4>
+          <p className="mt-1 text-muted-foreground">{description}</p>
+        </div>
 
-      <div
-        className={cn(
-          "z-10 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground shrink-0",
-          "md:order-2"
-        )}
-      >
-        {Icon ? <Icon className="h-8 w-8" /> : null}
+        <div
+          className={cn(
+            "z-10 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground shrink-0",
+            "md:order-2"
+          )}
+        >
+          {Icon ? <Icon className="h-8 w-8" /> : null}
+        </div>
       </div>
     </div>
   );
