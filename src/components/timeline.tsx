@@ -16,7 +16,7 @@ export function Timeline({ children }: TimelineProps) {
         className="absolute left-1/2 top-4 hidden h-full w-0.5 -translate-x-1/2 bg-border md:block"
         aria-hidden="true"
       ></div>
-      <div className="space-y-8 md:space-y-0">
+      <div className="space-y-8 md:space-y-0 md:gap-y-10 grid">
         {children}
       </div>
     </div>
@@ -31,7 +31,7 @@ interface TimelineItemProps {
 }
 
 export function TimelineItem({ iconName, title, description, index }: TimelineItemProps) {
-  const ref = useRef<HTMLLIElement>(null);
+  const ref = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
@@ -59,32 +59,35 @@ export function TimelineItem({ iconName, title, description, index }: TimelineIt
   }, []);
   
   const Icon = LucideIcons[iconName] as LucideIcon;
-  const isMdEven = index % 2 === 0;
+  const isEven = index % 2 === 0;
 
   return (
-    <li
+    <div
       ref={ref}
-      className={cn("opacity-0", isVisible && "timeline-item-animation")}
+      className={cn(
+        "opacity-0 md:grid md:grid-cols-[1fr_auto_1fr] md:items-center md:gap-x-12",
+        "relative flex items-center gap-x-4",
+        isVisible && "timeline-item-animation"
+      )}
     >
-      <div className="flex items-start md:grid md:grid-cols-[1fr_auto_1fr] md:gap-x-12">
-        {/* Contenido (izquierda o derecha en desktop) */}
-        <div className={cn(
+      <div
+        className={cn(
           "w-full p-4 rounded-lg border bg-card",
-          isMdEven ? "md:order-3 md:text-left" : "md:order-1 md:text-right",
-          "ml-4 md:ml-0" // Margen solo para mobile
-        )}>
-          <h4 className="text-xl font-semibold">{title}</h4>
-          <p className="mt-1 text-muted-foreground">{description}</p>
-        </div>
-        
-        {/* Icono central */}
-        <div className={cn(
-          "order-first md:order-2 z-10 flex h-16 w-16 md:h-20 md:w-20 items-center justify-center rounded-full bg-primary text-primary-foreground shrink-0",
-          "md:mx-auto"
-        )}>
-          {Icon ? <Icon className="h-8 w-8 md:h-10 md:w-10" /> : null}
-        </div>
+          isEven ? "md:order-1 md:text-right" : "md:order-3 md:text-left"
+        )}
+      >
+        <h4 className="text-xl font-semibold">{title}</h4>
+        <p className="mt-1 text-muted-foreground">{description}</p>
       </div>
-    </li>
+
+      <div
+        className={cn(
+          "z-10 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-primary-foreground shrink-0",
+          "md:order-2"
+        )}
+      >
+        {Icon ? <Icon className="h-8 w-8" /> : null}
+      </div>
+    </div>
   );
 }
