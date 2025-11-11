@@ -87,25 +87,43 @@
     {
       "id": "dooh-ad-1",
       "description": "A digital billboard on a building in a city.",
-      "imageUrl": "https://images.unsplash.com/photo-1637461281423-c707dfd12178?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx1cmJhbiUyMGJpbGxib2FyZHxlbnwwfHx8fDE3NjI4MzM5MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.40-AM-7-1.jpeg",
       "imageHint": "urban billboard"
     },
     {
       "id": "dooh-ad-2",
       "description": "An advertisement on a bus stop shelter.",
-      "imageUrl": "https://images.unsplash.com/photo-1613481417091-d598f6f511de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxidXMlMjBzdG9wfGVufDB8fHx8MTc2Mjc3NTE5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.42-AM-3.jpeg",
       "imageHint": "bus stop"
     },
     {
       "id": "dooh-ad-3",
       "description": "A large billboard on the side of a highway.",
-      "imageUrl": "https://images.unsplash.com/photo-1685286556228-a79a2b4418ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoaWdod2F5JTIwYmlsbGJvYXJkfGVufDB8fHx8MTc2MjgzMzkxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.42-AM-1-1.jpeg",
       "imageHint": "highway billboard"
     },
     {
       "id": "dooh-ad-4",
       "description": "Digital screen inside a shopping mall.",
-      "imageUrl": "https://images.unsplash.com/photo-1740377016211-21ac5333fa7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYWxsJTIwc2NyZWVufGVufDB8fHx8MTc2MjgzMzkxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.42-AM-2-1.jpeg",
+      "imageHint": "mall screen"
+    },
+    {
+      "id": "dooh-ad-5",
+      "description": "Digital screen inside a shopping mall.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.40-AM-7.jpeg",
+      "imageHint": "mall screen"
+    },
+    {
+      "id": "dooh-ad-6",
+      "description": "Digital screen inside a shopping mall.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.42-AM-2.jpeg",
+      "imageHint": "mall screen"
+    },
+    {
+      "id": "dooh-ad-7",
+      "description": "Digital screen inside a shopping mall.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.42-AM-1.jpeg",
       "imageHint": "mall screen"
     },
     {
