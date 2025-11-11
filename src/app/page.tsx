@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -343,6 +342,11 @@ export default function Home() {
               </ul>
             </div>
           </div>
+          {doohCarouselImages.length > 0 && (
+            <div className="mt-16">
+              <ImageCarousel images={doohCarouselImages} />
+            </div>
+          )}
         </div>
       </section>
 
