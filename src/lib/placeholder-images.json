@@ -50,7 +50,7 @@
     },
     {
       "id": "hero-mall-screen",
-      "description": "A digital screen inside a shopping mall with blue and orange tones.",
+      "description": "Supermercado",
       "imageUrl": "https://images.unsplash.com/photo-1530738472658-404f693bd4b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjZW50cm8lMjBjb21lcmNpYWx8ZW58MHx8fHwxNzYyMzkyNjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "shopping mall"
     },
@@ -74,14 +74,14 @@
     },
     {
       "id": "success-story-university",
-      "description": "A university campus building",
+      "description": "Caso de éxito de universidad",
       "imageUrl": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHVkZW50c3xlbnwwfHx8fDE3NjI1Mzc5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "students"
     },
     {
       "id": "soluciones-reemplazo",
-      "description": "Advertising solutions in a supermarket.",
-      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/bdadaa5f-8c7d-4213-a3ef-7cf2c9989679.jpg",
+      "description": "Publicidad en tienda Casa Ley",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/unnamed.jpg",
       "imageHint": "advertising supermarket"
     },
     {
