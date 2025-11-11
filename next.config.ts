@@ -39,6 +39,18 @@ const nextConfig: NextConfig = {
         hostname: 'polipastosexpert.shop',
         port: '',
         pathname: '/**',
+      },
+       {
+        protocol: 'https',
+        hostname: 'apidata.googleusercontent.com',
+        port: '',
+        pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'ffcd28ba0559a2c87ce680fab79f6f6a0f357ad010d1ba7ee8de2cc-apidata.googleusercontent.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
