@@ -233,6 +233,7 @@ export default function Home() {
   const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'soluciones-reemplazo');
   const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
   const doohCarouselImages = PlaceHolderImages.filter(p => p.id.startsWith('dooh-ad-'));
+  const solucionesCarouselImages = PlaceHolderImages.filter(p => p.id.startsWith('soluciones-ad-'));
 
 
   return (
@@ -342,9 +343,9 @@ export default function Home() {
               </ul>
             </div>
           </div>
-          {doohCarouselImages.length > 0 && (
+          {solucionesCarouselImages.length > 0 && (
             <div className="mt-16">
-              <ImageCarousel images={doohCarouselImages} />
+              <ImageCarousel images={solucionesCarouselImages} />
             </div>
           )}
         </div>

@@ -107,6 +107,42 @@
       "description": "Digital screen inside a shopping mall.",
       "imageUrl": "https://images.unsplash.com/photo-1740377016211-21ac5333fa7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYWxsJTIwc2NyZWVufGVufDB8fHx8MTc2MjgzMzkxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "mall screen"
+    },
+    {
+      "id": "soluciones-ad-1",
+      "description": "In-store advertisement example 1.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.40-AM-3.jpeg",
+      "imageHint": "store ad"
+    },
+    {
+      "id": "soluciones-ad-2",
+      "description": "In-store advertisement example 2.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.40-AM-2.jpeg",
+      "imageHint": "store ad"
+    },
+    {
+      "id": "soluciones-ad-3",
+      "description": "In-store advertisement example 3.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.40-AM-1.jpeg",
+      "imageHint": "store ad"
+    },
+    {
+      "id": "soluciones-ad-4",
+      "description": "In-store advertisement example 4.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.40-AM.jpeg",
+      "imageHint": "store ad"
+    },
+    {
+      "id": "soluciones-ad-5",
+      "description": "In-store advertisement example 5.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.39-AM-2.jpeg",
+      "imageHint": "store ad"
+    },
+    {
+      "id": "soluciones-ad-6",
+      "description": "In-store advertisement example 6.",
+      "imageUrl": "https://polipastosexpert.shop/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-06-at-11.25.39-AM-1.jpeg",
+      "imageHint": "store ad"
     }
   ]
 }
