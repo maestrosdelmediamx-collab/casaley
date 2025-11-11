@@ -18,6 +18,7 @@ type AdCarouselProps = {
 
 const Icon = ({ name, ...props }: { name: keyof typeof LucideIcons } & React.ComponentProps<LucideIcon>) => {
   const LucideIcon = LucideIcons[name];
+  if (!LucideIcon) return null;
   return <LucideIcon {...props} />;
 };
 
