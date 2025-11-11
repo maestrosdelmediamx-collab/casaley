@@ -8,7 +8,6 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Timeline, TimelineItem } from "@/components/timeline";
-
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -21,11 +20,13 @@ import {
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { AdCalculator } from "@/components/ad-calculator";
 import { AdCarousel } from "@/components/ad-carousel";
+import { ImageCarousel } from "@/components/image-carousel";
 import type { LucideIcon } from 'lucide-react';
 import * as LucideIcons from 'lucide-react';
 
-const Icon = ({ name, ...props }: { name: keyof typeof LucideIcons } & React.ComponentProps<LucideIcon>) => {
-  const LucideIcon = LucideIcons[name];
+const Icon = ({ name, ...props }: { name: keyof typeof LucideIcons } & Omit<React.ComponentProps<LucideIcon>, "name">) => {
+  const LucideIcon = LucideIcons[name] as LucideIcon;
+  if (!LucideIcon) return null;
   return <LucideIcon {...props} />;
 };
 
@@ -232,6 +233,7 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
   const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'soluciones-reemplazo');
   const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
+  const doohCarouselImages = PlaceHolderImages.filter(p => p.id.startsWith('dooh-ad-'));
 
 
   return (
@@ -283,8 +285,8 @@ export default function Home() {
             </p>
           </div>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
-            {stats.map((stat, index) => (
-              <Card key={index} className="text-center group">
+            {stats.map((stat) => (
+              <Card key={stat.label} className="text-center group">
                 <CardContent className="pt-6">
                   <div className="flex justify-center">
                      <Icon name={stat.iconName} className="h-10 w-10 text-secondary transition-transform duration-300 group-hover:scale-110" />
@@ -329,8 +331,8 @@ export default function Home() {
                 Captura la atención de los compradores con formatos de alto impacto en el punto de venta. Casa Ley Media te ayuda a estar presente en el momento clave de la decisión de compra.
               </p>
               <ul className="space-y-4">
-                {inStoreSolutions.map((solution, index) => (
-                  <li key={index} className="flex items-start gap-4">
+                {inStoreSolutions.map((solution) => (
+                  <li key={solution.title} className="flex items-start gap-4">
                     <Icon name={solution.iconName} className="h-6 w-6 text-secondary" />
                     <div>
                       <h4 className="font-semibold">{solution.title}</h4>
@@ -369,6 +371,11 @@ export default function Home() {
               </Card>
             ))}
           </div>
+           {doohCarouselImages.length > 0 && (
+            <div className="mt-16">
+              <ImageCarousel images={doohCarouselImages} />
+            </div>
+          )}
         </div>
       </section>
 
@@ -385,7 +392,7 @@ export default function Home() {
           <Timeline>
             {timelineSteps.map((step, index) => (
               <TimelineItem 
-                key={index} 
+                key={step.title}
                 iconName={step.iconName} 
                 title={step.title} 
                 description={step.description}
@@ -474,8 +481,8 @@ export default function Home() {
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
-                  {successStats.map((stat, index) => (
-                    <div key={index} className="bg-background p-4 rounded-lg">
+                  {successStats.map((stat) => (
+                    <div key={stat.label} className="bg-background p-4 rounded-lg">
                       <div className="flex justify-center mb-2">
                         <Icon name={stat.iconName} className="h-8 w-8 text-secondary" />
                       </div>
