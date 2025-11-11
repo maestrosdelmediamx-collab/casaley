@@ -231,7 +231,6 @@ export default function Home() {
   
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-mall-screen');
   const inStoreSolutionsImage = PlaceHolderImages.find(p => p.id === 'soluciones-reemplazo');
-  const inStoreSolutionsImage2 = PlaceHolderImages.find(p => p.id === 'soluciones-reemplazo-2');
   const successStoryImage = PlaceHolderImages.find(p => p.id === 'success-story-university');
   const doohCarouselImages = PlaceHolderImages.filter(p => p.id.startsWith('dooh-ad-'));
   const solucionesCarouselImages = PlaceHolderImages.filter(p => p.id.startsWith('soluciones-ad-'));
@@ -315,29 +314,16 @@ export default function Home() {
           </div>
           
           <div className="grid items-center gap-12 md:grid-cols-2">
-            <div className="space-y-4">
-              <div className="relative aspect-video rounded-xl overflow-hidden">
-                {inStoreSolutionsImage && (
-                  <Image
-                    src={inStoreSolutionsImage.imageUrl}
-                    alt={inStoreSolutionsImage.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={inStoreSolutionsImage.imageHint}
-                  />
-                )}
-              </div>
-              <div className="relative aspect-video rounded-xl overflow-hidden">
-                {inStoreSolutionsImage2 && (
-                  <Image
-                    src={inStoreSolutionsImage2.imageUrl}
-                    alt={inStoreSolutionsImage2.description}
-                    fill
-                    className="object-cover"
-                    data-ai-hint={inStoreSolutionsImage2.imageHint}
-                  />
-                )}
-              </div>
+            <div className="relative aspect-video rounded-xl overflow-hidden">
+              {inStoreSolutionsImage && (
+                <Image
+                  src={inStoreSolutionsImage.imageUrl}
+                  alt={inStoreSolutionsImage.description}
+                  fill
+                  className="object-cover"
+                  data-ai-hint={inStoreSolutionsImage.imageHint}
+                />
+              )}
             </div>
             <div className="space-y-6 text-left">
               <h3 className="text-2xl font-bold text-primary">Soluciones en Tienda (Offline)</h3>
